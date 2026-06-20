@@ -1,0 +1,37 @@
+﻿[
+  {
+    "category": "HTML",
+    "file": "html.json",
+    "count": 136
+  },
+  {
+    "category": "CSS",
+    "file": "css.json",
+    "count": 191
+  },
+  {
+    "category": "JavaScript",
+    "file": "javascript.json",
+    "count": 230
+  },
+  {
+    "category": "React",
+    "file": "react.json",
+    "count": 191
+  },
+  {
+    "category": "TypeScript",
+    "file": "typescript.json",
+    "count": 173
+  },
+  {
+    "category": "Web/API",
+    "file": "web-api.json",
+    "count": 212
+  },
+  {
+    "category": "Git",
+    "file": "git.json",
+    "count": 140
+  }
+]

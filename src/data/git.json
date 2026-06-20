@@ -1,0 +1,3922 @@
+[
+  {
+    "id": "git-001-vcs",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає система контролю версій у Git?",
+      "Яке твердження найточніше описує система контролю версій?",
+      "Оберіть правильне пояснення для система контролю версій."
+    ],
+    "correctAnswers": [
+      "зберігає історію змін, авторство та дозволяє паралельну роботу над кодом",
+      "система контролю версій зберігає історію змін, авторство та дозволяє паралельну роботу над кодом"
+    ],
+    "wrongAnswers": [
+      "створює commit із поточного вмісту staging area",
+      "перемикає working tree та HEAD на існуючу гілку",
+      "дозволяє reorder, squash, edit, reword або drop локальні commits",
+      "пересуває HEAD і скидає index, але залишає working tree",
+      "очищує та пакує недосяжні й розрізнені objects для оптимізації сховища",
+      "є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити"
+    ],
+    "explanation": "Зберігає історію змін, авторство та дозволяє паралельну роботу над кодом.",
+    "interviewAnswer": "система контролю версій: зберігає історію змін, авторство та дозволяє паралельну роботу над кодом.",
+    "tags": [
+      "fundamentals",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-002-distributed",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає розподілена модель Git у Git?",
+      "Яке твердження найточніше описує розподілена модель Git?",
+      "Оберіть правильне пояснення для розподілена модель Git."
+    ],
+    "correctAnswers": [
+      "надає кожному clone повну локальну історію репозиторію",
+      "розподілена модель Git надає кожному clone повну локальну історію репозиторію"
+    ],
+    "wrongAnswers": [
+      "коротко пояснює намір зміни та за потреби причину в тілі",
+      "створює нову гілку й одразу перемикається на неї",
+      "об'єднує кілька commits в один новий commit",
+      "пересуває HEAD та перезаписує index і tracked working tree файли",
+      "зберігає вміст файлу без імені та файлового шляху",
+      "запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його"
+    ],
+    "explanation": "Надає кожному clone повну локальну історію репозиторію.",
+    "interviewAnswer": "розподілена модель Git: надає кожному clone повну локальну історію репозиторію.",
+    "tags": [
+      "fundamentals",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-003-repository",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає Git-репозиторій у Git?",
+      "Яке твердження найточніше описує Git-репозиторій?",
+      "Оберіть правильне пояснення для Git-репозиторій."
+    ],
+    "correctAnswers": [
+      "містить робочі файли та базу історії в каталозі .git",
+      "Git-репозиторій містить робочі файли та базу історії в каталозі .git"
+    ],
+    "wrongAnswers": [
+      "показує unstaged-різницю між working tree та index за замовчуванням",
+      "історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій",
+      "позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message",
+      "полягає у втраті незбережених tracked-змін робочого дерева",
+      "зберігає імена, режими та посилання на blobs або вкладені trees",
+      "дозволяє перевірити криптографічний підпис автора або системи підписання"
+    ],
+    "explanation": "Містить робочі файли та базу історії в каталозі .git.",
+    "interviewAnswer": "Git-репозиторій: містить робочі файли та базу історії в каталозі .git.",
+    "tags": [
+      "fundamentals",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-004-init",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git init у Git?",
+      "Яке твердження найточніше описує git init?",
+      "Оберіть правильне пояснення для git init."
+    ],
+    "correctAnswers": [
+      "створює новий Git-репозиторій у поточному каталозі",
+      "git init створює новий Git-репозиторій у поточному каталозі"
+    ],
+    "wrongAnswers": [
+      "показує різницю між staging area та поточним HEAD",
+      "показує локальні гілки та позначає поточну",
+      "зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження",
+      "додає зворотний commit без переписування історії, тоді як reset переміщує ref",
+      "містить tree, parent commits, автора, committer і message",
+      "зберігає історію змін, авторство та дозволяє паралельну роботу над кодом"
+    ],
+    "explanation": "Створює новий Git-репозиторій у поточному каталозі.",
+    "interviewAnswer": "git init: створює новий Git-репозиторій у поточному каталозі.",
+    "tags": [
+      "basics",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-005-clone",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git clone у Git?",
+      "Яке твердження найточніше описує git clone?",
+      "Оберіть правильне пояснення для git clone."
+    ],
+    "correctAnswers": [
+      "створює локальну копію віддаленого репозиторію та налаштовує remote",
+      "git clone створює локальну копію віддаленого репозиторію та налаштовує remote"
+    ],
+    "wrongAnswers": [
+      "показує історію commits поточної гілки з доступними форматами й фільтрами",
+      "видаляє локальну гілку лише після перевірки, що вона merged",
+      "є локальним коротким ім'ям для URL іншого Git-репозиторію",
+      "замінює останній commit новим із оновленим snapshot або message",
+      "ідентифікує вміст object криптографічним hash",
+      "надає кожному clone повну локальну історію репозиторію"
+    ],
+    "explanation": "Створює локальну копію віддаленого репозиторію та налаштовує remote.",
+    "interviewAnswer": "git clone: створює локальну копію віддаленого репозиторію та налаштовує remote.",
+    "tags": [
+      "remotes",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-006-working-tree",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає working tree у Git?",
+      "Яке твердження найточніше описує working tree?",
+      "Оберіть правильне пояснення для working tree."
+    ],
+    "correctAnswers": [
+      "є поточним розгорнутим станом файлів, який користувач редагує",
+      "working tree є поточним розгорнутим станом файлів, який користувач редагує"
+    ],
+    "wrongAnswers": [
+      "показує конкретний Git-об'єкт, зазвичай commit і його patch",
+      "примусово видаляє локальне посилання гілки без перевірки merge",
+      "показує налаштовані remotes та їхні fetch і push URLs",
+      "переписує його ID і потребує узгодженого force push",
+      "означає, що будь-яка зміна вмісту створює object з іншим ID",
+      "містить робочі файли та базу історії в каталозі .git"
+    ],
+    "explanation": "Є поточним розгорнутим станом файлів, який користувач редагує.",
+    "interviewAnswer": "working tree: є поточним розгорнутим станом файлів, який користувач редагує.",
+    "tags": [
+      "fundamentals",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-007-staging",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає staging area у Git?",
+      "Яке твердження найточніше описує staging area?",
+      "Оберіть правильне пояснення для staging area."
+    ],
+    "correctAnswers": [
+      "зберігає підготовлений snapshot змін для наступного commit",
+      "staging area зберігає підготовлений snapshot змін для наступного commit"
+    ],
+    "wrongAnswers": [
+      "показує останній commit і автора для кожного рядка файлу",
+      "означає, що HEAD вказує прямо на commit, а не на branch reference",
+      "є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git",
+      "показує локальну історію переміщень refs і допомагає відновити загублений commit",
+      "є рухомим іменем, що вказує на object ID, наприклад branch або tag",
+      "створює новий Git-репозиторій у поточному каталозі"
+    ],
+    "explanation": "Зберігає підготовлений snapshot змін для наступного commit.",
+    "interviewAnswer": "staging area: зберігає підготовлений snapshot змін для наступного commit.",
+    "tags": [
+      "fundamentals",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-008-commit-object",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає commit у Git?",
+      "Яке твердження найточніше описує commit?",
+      "Оберіть правильне пояснення для commit."
+    ],
+    "correctAnswers": [
+      "є незмінним snapshot із повідомленням, авторством і посиланням на батьків",
+      "commit є незмінним snapshot із повідомленням, авторством і посиланням на батьків"
+    ],
+    "wrongAnswers": [
+      "групує commits за авторами або іншими критеріями для огляду історії",
+      "може стати недосяжним після перемикання, якщо не створити гілку або tag",
+      "часто вказує на оригінальний репозиторій, від якого створено fork",
+      "тимчасово зберігає tracked-зміни та очищає working tree",
+      "вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main",
+      "створює локальну копію віддаленого репозиторію та налаштовує remote"
+    ],
+    "explanation": "Є незмінним snapshot із повідомленням, авторством і посиланням на батьків.",
+    "interviewAnswer": "commit: є незмінним snapshot із повідомленням, авторством і посиланням на батьків.",
+    "tags": [
+      "fundamentals",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-009-status",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git status у Git?",
+      "Яке твердження найточніше описує git status?",
+      "Оберіть правильне пояснення для git status."
+    ],
+    "correctAnswers": [
+      "показує стан tracked, untracked, staged і modified файлів",
+      "git status показує стан tracked, untracked, staged і modified файлів"
+    ],
+    "wrongAnswers": [
+      "вже відомий Git і може бути unmodified, modified або staged",
+      "є основною гілкою, яку платформа використовує для clone, PR та налаштувань",
+      "завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку",
+      "додає до stash також untracked-файли",
+      "є commit, до якого можна дійти переходами через parent links",
+      "є поточним розгорнутим станом файлів, який користувач редагує"
+    ],
+    "explanation": "Показує стан tracked, untracked, staged і modified файлів.",
+    "interviewAnswer": "git status: показує стан tracked, untracked, staged і modified файлів.",
+    "tags": [
+      "basics",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-010-add",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git add у Git?",
+      "Яке твердження найточніше описує git add?",
+      "Оберіть правильне пояснення для git add."
+    ],
+    "correctAnswers": [
+      "додає вибраний поточний вміст файлів до staging area",
+      "git add додає вибраний поточний вміст файлів до staging area"
+    ],
+    "wrongAnswers": [
+      "існує у working tree, але ще не доданий до історії Git",
+      "інтегрує історію вказаної гілки в поточну гілку",
+      "виконує fetch і потім інтегрує upstream через merge або rebase",
+      "показує доступні stash entries",
+      "знаходить найкращого спільного ancestor двох commits",
+      "зберігає підготовлений snapshot змін для наступного commit"
+    ],
+    "explanation": "Додає вибраний поточний вміст файлів до staging area.",
+    "interviewAnswer": "git add: додає вибраний поточний вміст файлів до staging area.",
+    "tags": [
+      "basics",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-011-add-patch",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git add -p у Git?",
+      "Яке твердження найточніше описує git add -p?",
+      "Оберіть правильне пояснення для git add -p."
+    ],
+    "correctAnswers": [
+      "дозволяє інтерактивно stage-ити окремі частини змін",
+      "git add -p дозволяє інтерактивно stage-ити окремі частини змін"
+    ],
+    "wrongAnswers": [
+      "описує шаблони навмисно не відстежуваних файлів",
+      "просто пересуває branch pointer вперед, коли історія не розійшлася",
+      "надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію",
+      "застосовує stash, залишаючи його у списку",
+      "є унікальним достатнім префіксом повного object ID у поточному репозиторії",
+      "є незмінним snapshot із повідомленням, авторством і посиланням на батьків"
+    ],
+    "explanation": "Дозволяє інтерактивно stage-ити окремі частини змін.",
+    "interviewAnswer": "git add -p: дозволяє інтерактивно stage-ити окремі частини змін.",
+    "tags": [
+      "basics",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-012-commit",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git commit у Git?",
+      "Яке твердження найточніше описує git commit?",
+      "Оберіть правильне пояснення для git commit."
+    ],
+    "correctAnswers": [
+      "створює commit із поточного вмісту staging area",
+      "git commit створює commit із поточного вмісту staging area"
+    ],
+    "wrongAnswers": [
+      "не припиняє відстеження файлу, який уже є в index",
+      "має два або більше батьків і зберігає точку об'єднання історій",
+      "задає віддалену гілку за замовчуванням для pull і status-порівняння",
+      "застосовує stash і видаляє його після успішного застосування",
+      "є платформним запитом на review та інтеграцію змін однієї гілки в іншу",
+      "показує стан tracked, untracked, staged і modified файлів"
+    ],
+    "explanation": "Створює commit із поточного вмісту staging area.",
+    "interviewAnswer": "git commit: створює commit із поточного вмісту staging area.",
+    "tags": [
+      "basics",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-013-commit-message",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає хороше commit message у Git?",
+      "Яке твердження найточніше описує хороше commit message?",
+      "Оберіть правильне пояснення для хороше commit message."
+    ],
+    "correctAnswers": [
+      "коротко пояснює намір зміни та за потреби причину в тілі",
+      "хороше commit message коротко пояснює намір зміни та за потреби причину в тілі"
+    ],
+    "wrongAnswers": [
+      "видаляє шлях з index, але зазвичай залишає файл у working tree",
+      "примусово створює merge commit навіть за можливості fast-forward",
+      "публікує гілку та налаштовує її upstream tracking reference",
+      "видаляє вибраний stash entry",
+      "перевіряє коректність, ризики, читабельність і тести до інтеграції",
+      "додає вибраний поточний вміст файлів до staging area"
+    ],
+    "explanation": "Коротко пояснює намір зміни та за потреби причину в тілі.",
+    "interviewAnswer": "хороше commit message: коротко пояснює намір зміни та за потреби причину в тілі.",
+    "tags": [
+      "collaboration",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-014-diff",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git diff у Git?",
+      "Яке твердження найточніше описує git diff?",
+      "Оберіть правильне пояснення для git diff."
+    ],
+    "correctAnswers": [
+      "показує unstaged-різницю між working tree та index за замовчуванням",
+      "git diff показує unstaged-різницю між working tree та index за замовчуванням"
+    ],
+    "wrongAnswers": [
+      "видаляє tracked-файл із working tree та stage-ить видалення",
+      "виникає, коли Git не може автоматично узгодити конкуруючі зміни",
+      "є локальним remote-tracking ref останнього відомого стану віддаленої main",
+      "створює гілку на початковому commit stash і застосовує зміни там",
+      "ізолює задачу в окремій короткоживучій гілці",
+      "дозволяє інтерактивно stage-ити окремі частини змін"
+    ],
+    "explanation": "Показує unstaged-різницю між working tree та index за замовчуванням.",
+    "interviewAnswer": "git diff: показує unstaged-різницю між working tree та index за замовчуванням.",
+    "tags": [
+      "inspection",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-015-diff-staged",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git diff --staged у Git?",
+      "Яке твердження найточніше описує git diff --staged?",
+      "Оберіть правильне пояснення для git diff --staged."
+    ],
+    "correctAnswers": [
+      "показує різницю між staging area та поточним HEAD",
+      "git diff --staged показує різницю між staging area та поточним HEAD"
+    ],
+    "wrongAnswers": [
+      "переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю",
+      "позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони",
+      "видаляє застарілі remote-tracking refs, яких більше немає на remote",
+      "є стабільним іменованим посиланням на конкретний object, часто release commit",
+      "використовує часту інтеграцію малих змін у головну гілку та короткі branches",
+      "створює commit із поточного вмісту staging area"
+    ],
+    "explanation": "Показує різницю між staging area та поточним HEAD.",
+    "interviewAnswer": "git diff --staged: показує різницю між staging area та поточним HEAD.",
+    "tags": [
+      "inspection",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-016-log",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git log у Git?",
+      "Яке твердження найточніше описує git log?",
+      "Оберіть правильне пояснення для git log."
+    ],
+    "correctAnswers": [
+      "показує історію commits поточної гілки з доступними форматами й фільтрами",
+      "git log показує історію commits поточної гілки з доступними форматами й фільтрами"
+    ],
+    "wrongAnswers": [
+      "є символічним посиланням на поточну гілку або конкретний commit",
+      "вимагає відредагувати правильний результат, stage-ити файл і завершити merge",
+      "видаляє branch reference на вказаному remote",
+      "є простим ref без окремого tag object і metadata",
+      "використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки",
+      "коротко пояснює намір зміни та за потреби причину в тілі"
+    ],
+    "explanation": "Показує історію commits поточної гілки з доступними форматами й фільтрами.",
+    "interviewAnswer": "git log: показує історію commits поточної гілки з доступними форматами й фільтрами.",
+    "tags": [
+      "inspection",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-017-show",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git show у Git?",
+      "Яке твердження найточніше описує git show?",
+      "Оберіть правильне пояснення для git show."
+    ],
+    "correctAnswers": [
+      "показує конкретний Git-об'єкт, зазвичай commit і його patch",
+      "git show показує конкретний Git-об'єкт, зазвичай commit і його patch"
+    ],
+    "wrongAnswers": [
+      "є рухомим посиланням на останній commit лінії розробки",
+      "намагається повернути стан до початку незавершеного merge",
+      "перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим",
+      "є окремим object із message, tagger, датою та можливим підписом",
+      "створює один commit у цільовій гілці з усіх змін PR",
+      "показує unstaged-різницю між working tree та index за замовчуванням"
+    ],
+    "explanation": "Показує конкретний Git-об'єкт, зазвичай commit і його patch.",
+    "interviewAnswer": "git show: показує конкретний Git-об'єкт, зазвичай commit і його patch.",
+    "tags": [
+      "inspection",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-018-blame",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git blame у Git?",
+      "Яке твердження найточніше описує git blame?",
+      "Оберіть правильне пояснення для git blame."
+    ],
+    "correctAnswers": [
+      "показує останній commit і автора для кожного рядка файлу",
+      "git blame показує останній commit і автора для кожного рядка файлу"
+    ],
+    "wrongAnswers": [
+      "створює нову гілку на поточному commit без перемикання",
+      "означають відповідно поточну сторону та сторону, яку інтегрують",
+      "перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню",
+      "надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично",
+      "додає commits PR лінійно поверх цільової гілки без merge commit",
+      "показує різницю між staging area та поточним HEAD"
+    ],
+    "explanation": "Показує останній commit і автора для кожного рядка файлу.",
+    "interviewAnswer": "git blame: показує останній commit і автора для кожного рядка файлу.",
+    "tags": [
+      "inspection",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-019-shortlog",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git shortlog у Git?",
+      "Яке твердження найточніше описує git shortlog?",
+      "Оберіть правильне пояснення для git shortlog."
+    ],
+    "correctAnswers": [
+      "групує commits за авторами або іншими критеріями для огляду історії",
+      "git shortlog групує commits за авторами або іншими критеріями для огляду історії"
+    ],
+    "wrongAnswers": [
+      "перемикає working tree та HEAD на існуючу гілку",
+      "порівнює дві вершини з їхнім спільним ancestor для побудови результату",
+      "після fetch переносить локальні commits поверх оновленого upstream",
+      "криптографічно підтверджує автора release-позначки",
+      "обмежує прямий push, force push або merge без review і status checks",
+      "показує історію commits поточної гілки з доступними форматами й фільтрами"
+    ],
+    "explanation": "Групує commits за авторами або іншими критеріями для огляду історії.",
+    "interviewAnswer": "git shortlog: групує commits за авторами або іншими критеріями для огляду історії.",
+    "tags": [
+      "inspection",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-020-tracked",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає tracked file у Git?",
+      "Яке твердження найточніше описує tracked file?",
+      "Оберіть правильне пояснення для tracked file."
+    ],
+    "correctAnswers": [
+      "вже відомий Git і може бути unmodified, modified або staged",
+      "tracked file вже відомий Git і може бути unmodified, modified або staged"
+    ],
+    "wrongAnswers": [
+      "створює нову гілку й одразу перемикається на неї",
+      "переносить commits поточної гілки на нову основу, створюючи нові commits",
+      "є серверною копією репозиторію у власному просторі користувача або організації",
+      "застосовує зміни вибраного commit поверх поточної гілки як новий commit",
+      "вимагають успішного CI до merge",
+      "показує конкретний Git-об'єкт, зазвичай commit і його patch"
+    ],
+    "explanation": "Вже відомий Git і може бути unmodified, modified або staged.",
+    "interviewAnswer": "tracked file: вже відомий Git і може бути unmodified, modified або staged.",
+    "tags": [
+      "fundamentals",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-021-untracked",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає untracked file у Git?",
+      "Яке твердження найточніше описує untracked file?",
+      "Оберіть правильне пояснення для untracked file."
+    ],
+    "correctAnswers": [
+      "існує у working tree, але ще не доданий до історії Git",
+      "untracked file існує у working tree, але ще не доданий до історії Git"
+    ],
+    "wrongAnswers": [
+      "історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій",
+      "переписує commit IDs, бо створює нові commit objects",
+      "відновлює working tree файл із index або іншого вказаного джерела",
+      "розв'язується staging результату та виконанням cherry-pick --continue",
+      "публікує роботу для раннього обговорення, але позначає її неготовою до merge",
+      "показує останній commit і автора для кожного рядка файлу"
+    ],
+    "explanation": "Існує у working tree, але ще не доданий до історії Git.",
+    "interviewAnswer": "untracked file: існує у working tree, але ще не доданий до історії Git.",
+    "tags": [
+      "fundamentals",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-022-gitignore",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає файл .gitignore у Git?",
+      "Яке твердження найточніше описує файл .gitignore?",
+      "Оберіть правильне пояснення для файл .gitignore."
+    ],
+    "correctAnswers": [
+      "описує шаблони навмисно не відстежуваних файлів",
+      "файл .gitignore описує шаблони навмисно не відстежуваних файлів"
+    ],
+    "wrongAnswers": [
+      "показує локальні гілки та позначає поточну",
+      "може спричинити дублювання та конфлікти для інших розробників",
+      "прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree",
+      "виконує бінарний пошук першого поганого commit між good і bad точками",
+      "легше перевіряється, тестується та безпечніше інтегрується",
+      "групує commits за авторами або іншими критеріями для огляду історії"
+    ],
+    "explanation": "Описує шаблони навмисно не відстежуваних файлів.",
+    "interviewAnswer": "файл .gitignore: описує шаблони навмисно не відстежуваних файлів.",
+    "tags": [
+      "basics",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-023-ignore-tracked",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає .gitignore для tracked-файлу у Git?",
+      "Яке твердження найточніше описує .gitignore для tracked-файлу?",
+      "Оберіть правильне пояснення для .gitignore для tracked-файлу."
+    ],
+    "correctAnswers": [
+      "не припиняє відстеження файлу, який уже є в index",
+      ".gitignore для tracked-файлу не припиняє відстеження файлу, який уже є в index"
+    ],
+    "wrongAnswers": [
+      "видаляє локальну гілку лише після перевірки, що вона merged",
+      "продовжує rebase після розв'язання та staging конфліктів",
+      "створює новий commit, що скасовує зміни вибраного commit",
+      "автоматизує пошук регресії командою або тестовим скриптом",
+      "залишається доступним у старих commits після звичайного видалення з останньої версії",
+      "вже відомий Git і може бути unmodified, modified або staged"
+    ],
+    "explanation": "Не припиняє відстеження файлу, який уже є в index.",
+    "interviewAnswer": ".gitignore для tracked-файлу: не припиняє відстеження файлу, який уже є в index.",
+    "tags": [
+      "basics",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-024-rm-cached",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git rm --cached у Git?",
+      "Яке твердження найточніше описує git rm --cached?",
+      "Оберіть правильне пояснення для git rm --cached."
+    ],
+    "correctAnswers": [
+      "видаляє шлях з index, але зазвичай залишає файл у working tree",
+      "git rm --cached видаляє шлях з index, але зазвичай залишає файл у working tree"
+    ],
+    "wrongAnswers": [
+      "примусово видаляє локальне посилання гілки без перевірки merge",
+      "скасовує поточний rebase і повертає початковий стан гілки",
+      "є безпечнішим за переписування, бо зберігає наявні commits",
+      "дозволяє мати кілька working trees одного репозиторію для різних гілок",
+      "вимагають негайної ротації credential, а потім за потреби очищення історії",
+      "існує у working tree, але ще не доданий до історії Git"
+    ],
+    "explanation": "Видаляє шлях з index, але зазвичай залишає файл у working tree.",
+    "interviewAnswer": "git rm --cached: видаляє шлях з index, але зазвичай залишає файл у working tree.",
+    "tags": [
+      "basics",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-025-rm",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git rm у Git?",
+      "Яке твердження найточніше описує git rm?",
+      "Оберіть правильне пояснення для git rm."
+    ],
+    "correctAnswers": [
+      "видаляє tracked-файл із working tree та stage-ить видалення",
+      "git rm видаляє tracked-файл із working tree та stage-ить видалення"
+    ],
+    "wrongAnswers": [
+      "означає, що HEAD вказує прямо на commit, а не на branch reference",
+      "дозволяє reorder, squash, edit, reword або drop локальні commits",
+      "пересуває поточну гілку та залежно від режиму змінює index і working tree",
+      "зберігає посилання на конкретний commit іншого репозиторію",
+      "узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff",
+      "описує шаблони навмисно не відстежуваних файлів"
+    ],
+    "explanation": "Видаляє tracked-файл із working tree та stage-ить видалення.",
+    "interviewAnswer": "git rm: видаляє tracked-файл із working tree та stage-ить видалення.",
+    "tags": [
+      "basics",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-026-mv",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git mv у Git?",
+      "Яке твердження найточніше описує git mv?",
+      "Оберіть правильне пояснення для git mv."
+    ],
+    "correctAnswers": [
+      "переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю",
+      "git mv переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю"
+    ],
+    "wrongAnswers": [
+      "може стати недосяжним після перемикання, якщо не створити гілку або tag",
+      "об'єднує кілька commits в один новий commit",
+      "пересуває HEAD, залишаючи index і working tree без змін",
+      "ініціалізує та checkout-ить записані commits вкладених submodules",
+      "задає атрибути шляхів, зокрема text normalization, diff і merge drivers",
+      "не припиняє відстеження файлу, який уже є в index"
+    ],
+    "explanation": "Переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю.",
+    "interviewAnswer": "git mv: переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю.",
+    "tags": [
+      "basics",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-027-head",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає HEAD у Git?",
+      "Яке твердження найточніше описує HEAD?",
+      "Оберіть правильне пояснення для HEAD."
+    ],
+    "correctAnswers": [
+      "є символічним посиланням на поточну гілку або конкретний commit",
+      "HEAD є символічним посиланням на поточну гілку або конкретний commit"
+    ],
+    "wrongAnswers": [
+      "є основною гілкою, яку платформа використовує для clone, PR та налаштувань",
+      "позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message",
+      "пересуває HEAD і скидає index, але залишає working tree",
+      "вбудовує історію іншого проєкту в підкаталог без окремого .git усередині",
+      "включають system, global, local і worktree з відповідними пріоритетами",
+      "видаляє шлях з index, але зазвичай залишає файл у working tree"
+    ],
+    "explanation": "Є символічним посиланням на поточну гілку або конкретний commit.",
+    "interviewAnswer": "HEAD: є символічним посиланням на поточну гілку або конкретний commit.",
+    "tags": [
+      "references",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-028-branch",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає Git branch у Git?",
+      "Яке твердження найточніше описує Git branch?",
+      "Оберіть правильне пояснення для Git branch."
+    ],
+    "correctAnswers": [
+      "є рухомим посиланням на останній commit лінії розробки",
+      "Git branch є рухомим посиланням на останній commit лінії розробки"
+    ],
+    "wrongAnswers": [
+      "інтегрує історію вказаної гілки в поточну гілку",
+      "зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження",
+      "пересуває HEAD та перезаписує index і tracked working tree файли",
+      "переписує велику частину історії для видалення секретів або зміни структури",
+      "створює скорочення для часто використовуваної Git-команди",
+      "видаляє tracked-файл із working tree та stage-ить видалення"
+    ],
+    "explanation": "Є рухомим посиланням на останній commit лінії розробки.",
+    "interviewAnswer": "Git branch: є рухомим посиланням на останній commit лінії розробки.",
+    "tags": [
+      "branches",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-029-branch-create",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git branch name у Git?",
+      "Яке твердження найточніше описує git branch name?",
+      "Оберіть правильне пояснення для git branch name."
+    ],
+    "correctAnswers": [
+      "створює нову гілку на поточному commit без перемикання",
+      "git branch name створює нову гілку на поточному commit без перемикання"
+    ],
+    "wrongAnswers": [
+      "просто пересуває branch pointer вперед, коли історія не розійшлася",
+      "є локальним коротким ім'ям для URL іншого Git-репозиторію",
+      "полягає у втраті незбережених tracked-змін робочого дерева",
+      "очищує та пакує недосяжні й розрізнені objects для оптимізації сховища",
+      "запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично",
+      "переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю"
+    ],
+    "explanation": "Створює нову гілку на поточному commit без перемикання.",
+    "interviewAnswer": "git branch name: створює нову гілку на поточному commit без перемикання.",
+    "tags": [
+      "branches",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-030-switch",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git switch branch у Git?",
+      "Яке твердження найточніше описує git switch branch?",
+      "Оберіть правильне пояснення для git switch branch."
+    ],
+    "correctAnswers": [
+      "перемикає working tree та HEAD на існуючу гілку",
+      "git switch branch перемикає working tree та HEAD на існуючу гілку"
+    ],
+    "wrongAnswers": [
+      "має два або більше батьків і зберігає точку об'єднання історій",
+      "показує налаштовані remotes та їхні fetch і push URLs",
+      "додає зворотний commit без переписування історії, тоді як reset переміщує ref",
+      "зберігає вміст файлу без імені та файлового шляху",
+      "перевіряє staged snapshot перед створенням commit",
+      "є символічним посиланням на поточну гілку або конкретний commit"
+    ],
+    "explanation": "Перемикає working tree та HEAD на існуючу гілку.",
+    "interviewAnswer": "git switch branch: перемикає working tree та HEAD на існуючу гілку.",
+    "tags": [
+      "branches",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-031-switch-create",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git switch -c name у Git?",
+      "Яке твердження найточніше описує git switch -c name?",
+      "Оберіть правильне пояснення для git switch -c name."
+    ],
+    "correctAnswers": [
+      "створює нову гілку й одразу перемикається на неї",
+      "git switch -c name створює нову гілку й одразу перемикається на неї"
+    ],
+    "wrongAnswers": [
+      "примусово створює merge commit навіть за можливості fast-forward",
+      "є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git",
+      "замінює останній commit новим із оновленим snapshot або message",
+      "зберігає імена, режими та посилання на blobs або вкладені trees",
+      "є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити",
+      "є рухомим посиланням на останній commit лінії розробки"
+    ],
+    "explanation": "Створює нову гілку й одразу перемикається на неї.",
+    "interviewAnswer": "git switch -c name: створює нову гілку й одразу перемикається на неї.",
+    "tags": [
+      "branches",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-032-checkout",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git checkout у Git?",
+      "Яке твердження найточніше описує git checkout?",
+      "Оберіть правильне пояснення для git checkout."
+    ],
+    "correctAnswers": [
+      "історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій",
+      "git checkout історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій"
+    ],
+    "wrongAnswers": [
+      "виникає, коли Git не може автоматично узгодити конкуруючі зміни",
+      "часто вказує на оригінальний репозиторій, від якого створено fork",
+      "переписує його ID і потребує узгодженого force push",
+      "містить tree, parent commits, автора, committer і message",
+      "запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його",
+      "створює нову гілку на поточному commit без перемикання"
+    ],
+    "explanation": "Історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій.",
+    "interviewAnswer": "git checkout: історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій.",
+    "tags": [
+      "branches",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-033-branch-list",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git branch у Git?",
+      "Яке твердження найточніше описує git branch?",
+      "Оберіть правильне пояснення для git branch."
+    ],
+    "correctAnswers": [
+      "показує локальні гілки та позначає поточну",
+      "git branch показує локальні гілки та позначає поточну"
+    ],
+    "wrongAnswers": [
+      "позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони",
+      "завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку",
+      "показує локальну історію переміщень refs і допомагає відновити загублений commit",
+      "ідентифікує вміст object криптографічним hash",
+      "дозволяє перевірити криптографічний підпис автора або системи підписання",
+      "перемикає working tree та HEAD на існуючу гілку"
+    ],
+    "explanation": "Показує локальні гілки та позначає поточну.",
+    "interviewAnswer": "git branch: показує локальні гілки та позначає поточну.",
+    "tags": [
+      "branches",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-034-branch-delete",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git branch -d у Git?",
+      "Яке твердження найточніше описує git branch -d?",
+      "Оберіть правильне пояснення для git branch -d."
+    ],
+    "correctAnswers": [
+      "видаляє локальну гілку лише після перевірки, що вона merged",
+      "git branch -d видаляє локальну гілку лише після перевірки, що вона merged"
+    ],
+    "wrongAnswers": [
+      "вимагає відредагувати правильний результат, stage-ити файл і завершити merge",
+      "виконує fetch і потім інтегрує upstream через merge або rebase",
+      "тимчасово зберігає tracked-зміни та очищає working tree",
+      "означає, що будь-яка зміна вмісту створює object з іншим ID",
+      "зберігає історію змін, авторство та дозволяє паралельну роботу над кодом",
+      "створює нову гілку й одразу перемикається на неї"
+    ],
+    "explanation": "Видаляє локальну гілку лише після перевірки, що вона merged.",
+    "interviewAnswer": "git branch -d: видаляє локальну гілку лише після перевірки, що вона merged.",
+    "tags": [
+      "branches",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-035-branch-force-delete",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git branch -D у Git?",
+      "Яке твердження найточніше описує git branch -D?",
+      "Оберіть правильне пояснення для git branch -D."
+    ],
+    "correctAnswers": [
+      "примусово видаляє локальне посилання гілки без перевірки merge",
+      "git branch -D примусово видаляє локальне посилання гілки без перевірки merge"
+    ],
+    "wrongAnswers": [
+      "намагається повернути стан до початку незавершеного merge",
+      "надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію",
+      "додає до stash також untracked-файли",
+      "є рухомим іменем, що вказує на object ID, наприклад branch або tag",
+      "надає кожному clone повну локальну історію репозиторію",
+      "історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій"
+    ],
+    "explanation": "Примусово видаляє локальне посилання гілки без перевірки merge.",
+    "interviewAnswer": "git branch -D: примусово видаляє локальне посилання гілки без перевірки merge.",
+    "tags": [
+      "branches",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-036-detached-head",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає detached HEAD у Git?",
+      "Яке твердження найточніше описує detached HEAD?",
+      "Оберіть правильне пояснення для detached HEAD."
+    ],
+    "correctAnswers": [
+      "означає, що HEAD вказує прямо на commit, а не на branch reference",
+      "detached HEAD означає, що HEAD вказує прямо на commit, а не на branch reference"
+    ],
+    "wrongAnswers": [
+      "означають відповідно поточну сторону та сторону, яку інтегрують",
+      "задає віддалену гілку за замовчуванням для pull і status-порівняння",
+      "показує доступні stash entries",
+      "вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main",
+      "містить робочі файли та базу історії в каталозі .git",
+      "показує локальні гілки та позначає поточну"
+    ],
+    "explanation": "Означає, що HEAD вказує прямо на commit, а не на branch reference.",
+    "interviewAnswer": "detached HEAD: означає, що HEAD вказує прямо на commit, а не на branch reference.",
+    "tags": [
+      "references",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-037-detached-commit",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає commit у detached HEAD у Git?",
+      "Яке твердження найточніше описує commit у detached HEAD?",
+      "Оберіть правильне пояснення для commit у detached HEAD."
+    ],
+    "correctAnswers": [
+      "може стати недосяжним після перемикання, якщо не створити гілку або tag",
+      "commit у detached HEAD може стати недосяжним після перемикання, якщо не створити гілку або tag"
+    ],
+    "wrongAnswers": [
+      "порівнює дві вершини з їхнім спільним ancestor для побудови результату",
+      "публікує гілку та налаштовує її upstream tracking reference",
+      "застосовує stash, залишаючи його у списку",
+      "є commit, до якого можна дійти переходами через parent links",
+      "створює новий Git-репозиторій у поточному каталозі",
+      "видаляє локальну гілку лише після перевірки, що вона merged"
+    ],
+    "explanation": "Може стати недосяжним після перемикання, якщо не створити гілку або tag.",
+    "interviewAnswer": "commit у detached HEAD: може стати недосяжним після перемикання, якщо не створити гілку або tag.",
+    "tags": [
+      "references",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-038-default-branch",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає default branch у Git?",
+      "Яке твердження найточніше описує default branch?",
+      "Оберіть правильне пояснення для default branch."
+    ],
+    "correctAnswers": [
+      "є основною гілкою, яку платформа використовує для clone, PR та налаштувань",
+      "default branch є основною гілкою, яку платформа використовує для clone, PR та налаштувань"
+    ],
+    "wrongAnswers": [
+      "переносить commits поточної гілки на нову основу, створюючи нові commits",
+      "є локальним remote-tracking ref останнього відомого стану віддаленої main",
+      "застосовує stash і видаляє його після успішного застосування",
+      "знаходить найкращого спільного ancestor двох commits",
+      "створює локальну копію віддаленого репозиторію та налаштовує remote",
+      "примусово видаляє локальне посилання гілки без перевірки merge"
+    ],
+    "explanation": "Є основною гілкою, яку платформа використовує для clone, PR та налаштувань.",
+    "interviewAnswer": "default branch: є основною гілкою, яку платформа використовує для clone, PR та налаштувань.",
+    "tags": [
+      "branches",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-039-merge",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git merge у Git?",
+      "Яке твердження найточніше описує git merge?",
+      "Оберіть правильне пояснення для git merge."
+    ],
+    "correctAnswers": [
+      "інтегрує історію вказаної гілки в поточну гілку",
+      "git merge інтегрує історію вказаної гілки в поточну гілку"
+    ],
+    "wrongAnswers": [
+      "переписує commit IDs, бо створює нові commit objects",
+      "видаляє застарілі remote-tracking refs, яких більше немає на remote",
+      "видаляє вибраний stash entry",
+      "є унікальним достатнім префіксом повного object ID у поточному репозиторії",
+      "є поточним розгорнутим станом файлів, який користувач редагує",
+      "означає, що HEAD вказує прямо на commit, а не на branch reference"
+    ],
+    "explanation": "Інтегрує історію вказаної гілки в поточну гілку.",
+    "interviewAnswer": "git merge: інтегрує історію вказаної гілки в поточну гілку.",
+    "tags": [
+      "merge",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-040-fast-forward",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає fast-forward merge у Git?",
+      "Яке твердження найточніше описує fast-forward merge?",
+      "Оберіть правильне пояснення для fast-forward merge."
+    ],
+    "correctAnswers": [
+      "просто пересуває branch pointer вперед, коли історія не розійшлася",
+      "fast-forward merge просто пересуває branch pointer вперед, коли історія не розійшлася"
+    ],
+    "wrongAnswers": [
+      "може спричинити дублювання та конфлікти для інших розробників",
+      "видаляє branch reference на вказаному remote",
+      "створює гілку на початковому commit stash і застосовує зміни там",
+      "є платформним запитом на review та інтеграцію змін однієї гілки в іншу",
+      "зберігає підготовлений snapshot змін для наступного commit",
+      "може стати недосяжним після перемикання, якщо не створити гілку або tag"
+    ],
+    "explanation": "Просто пересуває branch pointer вперед, коли історія не розійшлася.",
+    "interviewAnswer": "fast-forward merge: просто пересуває branch pointer вперед, коли історія не розійшлася.",
+    "tags": [
+      "merge",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-041-merge-commit",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає merge commit у Git?",
+      "Яке твердження найточніше описує merge commit?",
+      "Оберіть правильне пояснення для merge commit."
+    ],
+    "correctAnswers": [
+      "має два або більше батьків і зберігає точку об'єднання історій",
+      "merge commit має два або більше батьків і зберігає точку об'єднання історій"
+    ],
+    "wrongAnswers": [
+      "продовжує rebase після розв'язання та staging конфліктів",
+      "перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим",
+      "є стабільним іменованим посиланням на конкретний object, часто release commit",
+      "перевіряє коректність, ризики, читабельність і тести до інтеграції",
+      "є незмінним snapshot із повідомленням, авторством і посиланням на батьків",
+      "є основною гілкою, яку платформа використовує для clone, PR та налаштувань"
+    ],
+    "explanation": "Має два або більше батьків і зберігає точку об'єднання історій.",
+    "interviewAnswer": "merge commit: має два або більше батьків і зберігає точку об'єднання історій.",
+    "tags": [
+      "merge",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-042-no-ff",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git merge --no-ff у Git?",
+      "Яке твердження найточніше описує git merge --no-ff?",
+      "Оберіть правильне пояснення для git merge --no-ff."
+    ],
+    "correctAnswers": [
+      "примусово створює merge commit навіть за можливості fast-forward",
+      "git merge --no-ff примусово створює merge commit навіть за можливості fast-forward"
+    ],
+    "wrongAnswers": [
+      "скасовує поточний rebase і повертає початковий стан гілки",
+      "перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню",
+      "є простим ref без окремого tag object і metadata",
+      "ізолює задачу в окремій короткоживучій гілці",
+      "показує стан tracked, untracked, staged і modified файлів",
+      "інтегрує історію вказаної гілки в поточну гілку"
+    ],
+    "explanation": "Примусово створює merge commit навіть за можливості fast-forward.",
+    "interviewAnswer": "git merge --no-ff: примусово створює merge commit навіть за можливості fast-forward.",
+    "tags": [
+      "merge",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-043-merge-conflict",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає merge conflict у Git?",
+      "Яке твердження найточніше описує merge conflict?",
+      "Оберіть правильне пояснення для merge conflict."
+    ],
+    "correctAnswers": [
+      "виникає, коли Git не може автоматично узгодити конкуруючі зміни",
+      "merge conflict виникає, коли Git не може автоматично узгодити конкуруючі зміни"
+    ],
+    "wrongAnswers": [
+      "дозволяє reorder, squash, edit, reword або drop локальні commits",
+      "після fetch переносить локальні commits поверх оновленого upstream",
+      "є окремим object із message, tagger, датою та можливим підписом",
+      "використовує часту інтеграцію малих змін у головну гілку та короткі branches",
+      "додає вибраний поточний вміст файлів до staging area",
+      "просто пересуває branch pointer вперед, коли історія не розійшлася"
+    ],
+    "explanation": "Виникає, коли Git не може автоматично узгодити конкуруючі зміни.",
+    "interviewAnswer": "merge conflict: виникає, коли Git не може автоматично узгодити конкуруючі зміни.",
+    "tags": [
+      "conflicts",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-044-conflict-markers",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає conflict markers у Git?",
+      "Яке твердження найточніше описує conflict markers?",
+      "Оберіть правильне пояснення для conflict markers."
+    ],
+    "correctAnswers": [
+      "позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони",
+      "conflict markers позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони"
+    ],
+    "wrongAnswers": [
+      "об'єднує кілька commits в один новий commit",
+      "є серверною копією репозиторію у власному просторі користувача або організації",
+      "надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично",
+      "використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки",
+      "дозволяє інтерактивно stage-ити окремі частини змін",
+      "має два або більше батьків і зберігає точку об'єднання історій"
+    ],
+    "explanation": "Позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони.",
+    "interviewAnswer": "conflict markers: позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони.",
+    "tags": [
+      "conflicts",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-045-resolve-conflict",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає розв'язання merge conflict у Git?",
+      "Яке твердження найточніше описує розв'язання merge conflict?",
+      "Оберіть правильне пояснення для розв'язання merge conflict."
+    ],
+    "correctAnswers": [
+      "вимагає відредагувати правильний результат, stage-ити файл і завершити merge",
+      "розв'язання merge conflict вимагає відредагувати правильний результат, stage-ити файл і завершити merge"
+    ],
+    "wrongAnswers": [
+      "позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message",
+      "відновлює working tree файл із index або іншого вказаного джерела",
+      "криптографічно підтверджує автора release-позначки",
+      "створює один commit у цільовій гілці з усіх змін PR",
+      "створює commit із поточного вмісту staging area",
+      "примусово створює merge commit навіть за можливості fast-forward"
+    ],
+    "explanation": "Вимагає відредагувати правильний результат, stage-ити файл і завершити merge.",
+    "interviewAnswer": "розв'язання merge conflict: вимагає відредагувати правильний результат, stage-ити файл і завершити merge.",
+    "tags": [
+      "conflicts",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-046-merge-abort",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git merge --abort у Git?",
+      "Яке твердження найточніше описує git merge --abort?",
+      "Оберіть правильне пояснення для git merge --abort."
+    ],
+    "correctAnswers": [
+      "намагається повернути стан до початку незавершеного merge",
+      "git merge --abort намагається повернути стан до початку незавершеного merge"
+    ],
+    "wrongAnswers": [
+      "зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження",
+      "прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree",
+      "застосовує зміни вибраного commit поверх поточної гілки як новий commit",
+      "додає commits PR лінійно поверх цільової гілки без merge commit",
+      "коротко пояснює намір зміни та за потреби причину в тілі",
+      "виникає, коли Git не може автоматично узгодити конкуруючі зміни"
+    ],
+    "explanation": "Намагається повернути стан до початку незавершеного merge.",
+    "interviewAnswer": "git merge --abort: намагається повернути стан до початку незавершеного merge.",
+    "tags": [
+      "conflicts",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-047-ours-theirs",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає ours і theirs під час merge у Git?",
+      "Яке твердження найточніше описує ours і theirs під час merge?",
+      "Оберіть правильне пояснення для ours і theirs під час merge."
+    ],
+    "correctAnswers": [
+      "означають відповідно поточну сторону та сторону, яку інтегрують",
+      "ours і theirs під час merge означають відповідно поточну сторону та сторону, яку інтегрують"
+    ],
+    "wrongAnswers": [
+      "є локальним коротким ім'ям для URL іншого Git-репозиторію",
+      "створює новий commit, що скасовує зміни вибраного commit",
+      "розв'язується staging результату та виконанням cherry-pick --continue",
+      "обмежує прямий push, force push або merge без review і status checks",
+      "показує unstaged-різницю між working tree та index за замовчуванням",
+      "позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони"
+    ],
+    "explanation": "Означають відповідно поточну сторону та сторону, яку інтегрують.",
+    "interviewAnswer": "ours і theirs під час merge: означають відповідно поточну сторону та сторону, яку інтегрують.",
+    "tags": [
+      "conflicts",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-048-three-way",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає three-way merge у Git?",
+      "Яке твердження найточніше описує three-way merge?",
+      "Оберіть правильне пояснення для three-way merge."
+    ],
+    "correctAnswers": [
+      "порівнює дві вершини з їхнім спільним ancestor для побудови результату",
+      "three-way merge порівнює дві вершини з їхнім спільним ancestor для побудови результату"
+    ],
+    "wrongAnswers": [
+      "показує налаштовані remotes та їхні fetch і push URLs",
+      "є безпечнішим за переписування, бо зберігає наявні commits",
+      "виконує бінарний пошук першого поганого commit між good і bad точками",
+      "вимагають успішного CI до merge",
+      "показує різницю між staging area та поточним HEAD",
+      "вимагає відредагувати правильний результат, stage-ити файл і завершити merge"
+    ],
+    "explanation": "Порівнює дві вершини з їхнім спільним ancestor для побудови результату.",
+    "interviewAnswer": "three-way merge: порівнює дві вершини з їхнім спільним ancestor для побудови результату.",
+    "tags": [
+      "merge",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-049-rebase",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git rebase у Git?",
+      "Яке твердження найточніше описує git rebase?",
+      "Оберіть правильне пояснення для git rebase."
+    ],
+    "correctAnswers": [
+      "переносить commits поточної гілки на нову основу, створюючи нові commits",
+      "git rebase переносить commits поточної гілки на нову основу, створюючи нові commits"
+    ],
+    "wrongAnswers": [
+      "є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git",
+      "пересуває поточну гілку та залежно від режиму змінює index і working tree",
+      "автоматизує пошук регресії командою або тестовим скриптом",
+      "публікує роботу для раннього обговорення, але позначає її неготовою до merge",
+      "показує історію commits поточної гілки з доступними форматами й фільтрами",
+      "намагається повернути стан до початку незавершеного merge"
+    ],
+    "explanation": "Переносить commits поточної гілки на нову основу, створюючи нові commits.",
+    "interviewAnswer": "git rebase: переносить commits поточної гілки на нову основу, створюючи нові commits.",
+    "tags": [
+      "rebase",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-050-rebase-history",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає вплив rebase на історію у Git?",
+      "Яке твердження найточніше описує вплив rebase на історію?",
+      "Оберіть правильне пояснення для вплив rebase на історію."
+    ],
+    "correctAnswers": [
+      "переписує commit IDs, бо створює нові commit objects",
+      "вплив rebase на історію переписує commit IDs, бо створює нові commit objects"
+    ],
+    "wrongAnswers": [
+      "часто вказує на оригінальний репозиторій, від якого створено fork",
+      "пересуває HEAD, залишаючи index і working tree без змін",
+      "дозволяє мати кілька working trees одного репозиторію для різних гілок",
+      "легше перевіряється, тестується та безпечніше інтегрується",
+      "показує конкретний Git-об'єкт, зазвичай commit і його patch",
+      "означають відповідно поточну сторону та сторону, яку інтегрують"
+    ],
+    "explanation": "Переписує commit IDs, бо створює нові commit objects.",
+    "interviewAnswer": "вплив rebase на історію: переписує commit IDs, бо створює нові commit objects.",
+    "tags": [
+      "rebase",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-051-rebase-public",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає rebase опублікованої спільної гілки у Git?",
+      "Яке твердження найточніше описує rebase опублікованої спільної гілки?",
+      "Оберіть правильне пояснення для rebase опублікованої спільної гілки."
+    ],
+    "correctAnswers": [
+      "може спричинити дублювання та конфлікти для інших розробників",
+      "rebase опублікованої спільної гілки може спричинити дублювання та конфлікти для інших розробників"
+    ],
+    "wrongAnswers": [
+      "завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку",
+      "пересуває HEAD і скидає index, але залишає working tree",
+      "зберігає посилання на конкретний commit іншого репозиторію",
+      "залишається доступним у старих commits після звичайного видалення з останньої версії",
+      "показує останній commit і автора для кожного рядка файлу",
+      "порівнює дві вершини з їхнім спільним ancestor для побудови результату"
+    ],
+    "explanation": "Може спричинити дублювання та конфлікти для інших розробників.",
+    "interviewAnswer": "rebase опублікованої спільної гілки: може спричинити дублювання та конфлікти для інших розробників.",
+    "tags": [
+      "rebase",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-052-rebase-continue",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git rebase --continue у Git?",
+      "Яке твердження найточніше описує git rebase --continue?",
+      "Оберіть правильне пояснення для git rebase --continue."
+    ],
+    "correctAnswers": [
+      "продовжує rebase після розв'язання та staging конфліктів",
+      "git rebase --continue продовжує rebase після розв'язання та staging конфліктів"
+    ],
+    "wrongAnswers": [
+      "виконує fetch і потім інтегрує upstream через merge або rebase",
+      "пересуває HEAD та перезаписує index і tracked working tree файли",
+      "ініціалізує та checkout-ить записані commits вкладених submodules",
+      "вимагають негайної ротації credential, а потім за потреби очищення історії",
+      "групує commits за авторами або іншими критеріями для огляду історії",
+      "переносить commits поточної гілки на нову основу, створюючи нові commits"
+    ],
+    "explanation": "Продовжує rebase після розв'язання та staging конфліктів.",
+    "interviewAnswer": "git rebase --continue: продовжує rebase після розв'язання та staging конфліктів.",
+    "tags": [
+      "rebase",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-053-rebase-abort",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git rebase --abort у Git?",
+      "Яке твердження найточніше описує git rebase --abort?",
+      "Оберіть правильне пояснення для git rebase --abort."
+    ],
+    "correctAnswers": [
+      "скасовує поточний rebase і повертає початковий стан гілки",
+      "git rebase --abort скасовує поточний rebase і повертає початковий стан гілки"
+    ],
+    "wrongAnswers": [
+      "надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію",
+      "полягає у втраті незбережених tracked-змін робочого дерева",
+      "вбудовує історію іншого проєкту в підкаталог без окремого .git усередині",
+      "узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff",
+      "вже відомий Git і може бути unmodified, modified або staged",
+      "переписує commit IDs, бо створює нові commit objects"
+    ],
+    "explanation": "Скасовує поточний rebase і повертає початковий стан гілки.",
+    "interviewAnswer": "git rebase --abort: скасовує поточний rebase і повертає початковий стан гілки.",
+    "tags": [
+      "rebase",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-054-interactive-rebase",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git rebase -i у Git?",
+      "Яке твердження найточніше описує git rebase -i?",
+      "Оберіть правильне пояснення для git rebase -i."
+    ],
+    "correctAnswers": [
+      "дозволяє reorder, squash, edit, reword або drop локальні commits",
+      "git rebase -i дозволяє reorder, squash, edit, reword або drop локальні commits"
+    ],
+    "wrongAnswers": [
+      "задає віддалену гілку за замовчуванням для pull і status-порівняння",
+      "додає зворотний commit без переписування історії, тоді як reset переміщує ref",
+      "переписує велику частину історії для видалення секретів або зміни структури",
+      "задає атрибути шляхів, зокрема text normalization, diff і merge drivers",
+      "існує у working tree, але ще не доданий до історії Git",
+      "може спричинити дублювання та конфлікти для інших розробників"
+    ],
+    "explanation": "Дозволяє reorder, squash, edit, reword або drop локальні commits.",
+    "interviewAnswer": "git rebase -i: дозволяє reorder, squash, edit, reword або drop локальні commits.",
+    "tags": [
+      "rebase",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-055-squash",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає squash commits у Git?",
+      "Яке твердження найточніше описує squash commits?",
+      "Оберіть правильне пояснення для squash commits."
+    ],
+    "correctAnswers": [
+      "об'єднує кілька commits в один новий commit",
+      "squash commits об'єднує кілька commits в один новий commit"
+    ],
+    "wrongAnswers": [
+      "публікує гілку та налаштовує її upstream tracking reference",
+      "замінює останній commit новим із оновленим snapshot або message",
+      "очищує та пакує недосяжні й розрізнені objects для оптимізації сховища",
+      "включають system, global, local і worktree з відповідними пріоритетами",
+      "описує шаблони навмисно не відстежуваних файлів",
+      "продовжує rebase після розв'язання та staging конфліктів"
+    ],
+    "explanation": "Об'єднує кілька commits в один новий commit.",
+    "interviewAnswer": "squash commits: об'єднує кілька commits в один новий commit.",
+    "tags": [
+      "history",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-056-fixup",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає fixup commit у Git?",
+      "Яке твердження найточніше описує fixup commit?",
+      "Оберіть правильне пояснення для fixup commit."
+    ],
+    "correctAnswers": [
+      "позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message",
+      "fixup commit позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message"
+    ],
+    "wrongAnswers": [
+      "є локальним remote-tracking ref останнього відомого стану віддаленої main",
+      "переписує його ID і потребує узгодженого force push",
+      "зберігає вміст файлу без імені та файлового шляху",
+      "створює скорочення для часто використовуваної Git-команди",
+      "не припиняє відстеження файлу, який уже є в index",
+      "скасовує поточний rebase і повертає початковий стан гілки"
+    ],
+    "explanation": "Позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message.",
+    "interviewAnswer": "fixup commit: позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message.",
+    "tags": [
+      "history",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-057-merge-vs-rebase",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає merge порівняно з rebase у Git?",
+      "Яке твердження найточніше описує merge порівняно з rebase?",
+      "Оберіть правильне пояснення для merge порівняно з rebase."
+    ],
+    "correctAnswers": [
+      "зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження",
+      "merge порівняно з rebase зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження"
+    ],
+    "wrongAnswers": [
+      "видаляє застарілі remote-tracking refs, яких більше немає на remote",
+      "показує локальну історію переміщень refs і допомагає відновити загублений commit",
+      "зберігає імена, режими та посилання на blobs або вкладені trees",
+      "запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично",
+      "видаляє шлях з index, але зазвичай залишає файл у working tree",
+      "дозволяє reorder, squash, edit, reword або drop локальні commits"
+    ],
+    "explanation": "Зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження.",
+    "interviewAnswer": "merge порівняно з rebase: зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження.",
+    "tags": [
+      "history",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-058-remote",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає remote у Git?",
+      "Яке твердження найточніше описує remote?",
+      "Оберіть правильне пояснення для remote."
+    ],
+    "correctAnswers": [
+      "є локальним коротким ім'ям для URL іншого Git-репозиторію",
+      "remote є локальним коротким ім'ям для URL іншого Git-репозиторію"
+    ],
+    "wrongAnswers": [
+      "видаляє branch reference на вказаному remote",
+      "тимчасово зберігає tracked-зміни та очищає working tree",
+      "містить tree, parent commits, автора, committer і message",
+      "перевіряє staged snapshot перед створенням commit",
+      "видаляє tracked-файл із working tree та stage-ить видалення",
+      "об'єднує кілька commits в один новий commit"
+    ],
+    "explanation": "Є локальним коротким ім'ям для URL іншого Git-репозиторію.",
+    "interviewAnswer": "remote: є локальним коротким ім'ям для URL іншого Git-репозиторію.",
+    "tags": [
+      "remotes",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-059-remote-v",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git remote -v у Git?",
+      "Яке твердження найточніше описує git remote -v?",
+      "Оберіть правильне пояснення для git remote -v."
+    ],
+    "correctAnswers": [
+      "показує налаштовані remotes та їхні fetch і push URLs",
+      "git remote -v показує налаштовані remotes та їхні fetch і push URLs"
+    ],
+    "wrongAnswers": [
+      "перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим",
+      "додає до stash також untracked-файли",
+      "ідентифікує вміст object криптографічним hash",
+      "є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити",
+      "переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю",
+      "позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message"
+    ],
+    "explanation": "Показує налаштовані remotes та їхні fetch і push URLs.",
+    "interviewAnswer": "git remote -v: показує налаштовані remotes та їхні fetch і push URLs.",
+    "tags": [
+      "remotes",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-060-origin",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає remote origin у Git?",
+      "Яке твердження найточніше описує remote origin?",
+      "Оберіть правильне пояснення для remote origin."
+    ],
+    "correctAnswers": [
+      "є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git",
+      "remote origin є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git"
+    ],
+    "wrongAnswers": [
+      "перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню",
+      "показує доступні stash entries",
+      "означає, що будь-яка зміна вмісту створює object з іншим ID",
+      "запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його",
+      "є символічним посиланням на поточну гілку або конкретний commit",
+      "зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження"
+    ],
+    "explanation": "Є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git.",
+    "interviewAnswer": "remote origin: є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git.",
+    "tags": [
+      "remotes",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-061-upstream-remote",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає remote upstream у Git?",
+      "Яке твердження найточніше описує remote upstream?",
+      "Оберіть правильне пояснення для remote upstream."
+    ],
+    "correctAnswers": [
+      "часто вказує на оригінальний репозиторій, від якого створено fork",
+      "remote upstream часто вказує на оригінальний репозиторій, від якого створено fork"
+    ],
+    "wrongAnswers": [
+      "після fetch переносить локальні commits поверх оновленого upstream",
+      "застосовує stash, залишаючи його у списку",
+      "є рухомим іменем, що вказує на object ID, наприклад branch або tag",
+      "дозволяє перевірити криптографічний підпис автора або системи підписання",
+      "є рухомим посиланням на останній commit лінії розробки",
+      "є локальним коротким ім'ям для URL іншого Git-репозиторію"
+    ],
+    "explanation": "Часто вказує на оригінальний репозиторій, від якого створено fork.",
+    "interviewAnswer": "remote upstream: часто вказує на оригінальний репозиторій, від якого створено fork.",
+    "tags": [
+      "remotes",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-062-fetch",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git fetch у Git?",
+      "Яке твердження найточніше описує git fetch?",
+      "Оберіть правильне пояснення для git fetch."
+    ],
+    "correctAnswers": [
+      "завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку",
+      "git fetch завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку"
+    ],
+    "wrongAnswers": [
+      "є серверною копією репозиторію у власному просторі користувача або організації",
+      "застосовує stash і видаляє його після успішного застосування",
+      "вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main",
+      "зберігає історію змін, авторство та дозволяє паралельну роботу над кодом",
+      "створює нову гілку на поточному commit без перемикання",
+      "показує налаштовані remotes та їхні fetch і push URLs"
+    ],
+    "explanation": "Завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку.",
+    "interviewAnswer": "git fetch: завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку.",
+    "tags": [
+      "remotes",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-063-pull",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git pull у Git?",
+      "Яке твердження найточніше описує git pull?",
+      "Оберіть правильне пояснення для git pull."
+    ],
+    "correctAnswers": [
+      "виконує fetch і потім інтегрує upstream через merge або rebase",
+      "git pull виконує fetch і потім інтегрує upstream через merge або rebase"
+    ],
+    "wrongAnswers": [
+      "відновлює working tree файл із index або іншого вказаного джерела",
+      "видаляє вибраний stash entry",
+      "є commit, до якого можна дійти переходами через parent links",
+      "надає кожному clone повну локальну історію репозиторію",
+      "перемикає working tree та HEAD на існуючу гілку",
+      "є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git"
+    ],
+    "explanation": "Виконує fetch і потім інтегрує upstream через merge або rebase.",
+    "interviewAnswer": "git pull: виконує fetch і потім інтегрує upstream через merge або rebase.",
+    "tags": [
+      "remotes",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-064-push",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git push у Git?",
+      "Яке твердження найточніше описує git push?",
+      "Оберіть правильне пояснення для git push."
+    ],
+    "correctAnswers": [
+      "надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію",
+      "git push надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію"
+    ],
+    "wrongAnswers": [
+      "прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree",
+      "створює гілку на початковому commit stash і застосовує зміни там",
+      "знаходить найкращого спільного ancestor двох commits",
+      "містить робочі файли та базу історії в каталозі .git",
+      "створює нову гілку й одразу перемикається на неї",
+      "часто вказує на оригінальний репозиторій, від якого створено fork"
+    ],
+    "explanation": "Надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію.",
+    "interviewAnswer": "git push: надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію.",
+    "tags": [
+      "remotes",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-065-tracking-branch",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає upstream tracking branch у Git?",
+      "Яке твердження найточніше описує upstream tracking branch?",
+      "Оберіть правильне пояснення для upstream tracking branch."
+    ],
+    "correctAnswers": [
+      "задає віддалену гілку за замовчуванням для pull і status-порівняння",
+      "upstream tracking branch задає віддалену гілку за замовчуванням для pull і status-порівняння"
+    ],
+    "wrongAnswers": [
+      "створює новий commit, що скасовує зміни вибраного commit",
+      "є стабільним іменованим посиланням на конкретний object, часто release commit",
+      "є унікальним достатнім префіксом повного object ID у поточному репозиторії",
+      "створює новий Git-репозиторій у поточному каталозі",
+      "історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій",
+      "завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку"
+    ],
+    "explanation": "Задає віддалену гілку за замовчуванням для pull і status-порівняння.",
+    "interviewAnswer": "upstream tracking branch: задає віддалену гілку за замовчуванням для pull і status-порівняння.",
+    "tags": [
+      "remotes",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-066-push-u",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git push -u origin branch у Git?",
+      "Яке твердження найточніше описує git push -u origin branch?",
+      "Оберіть правильне пояснення для git push -u origin branch."
+    ],
+    "correctAnswers": [
+      "публікує гілку та налаштовує її upstream tracking reference",
+      "git push -u origin branch публікує гілку та налаштовує її upstream tracking reference"
+    ],
+    "wrongAnswers": [
+      "є безпечнішим за переписування, бо зберігає наявні commits",
+      "є простим ref без окремого tag object і metadata",
+      "є платформним запитом на review та інтеграцію змін однієї гілки в іншу",
+      "створює локальну копію віддаленого репозиторію та налаштовує remote",
+      "показує локальні гілки та позначає поточну",
+      "виконує fetch і потім інтегрує upstream через merge або rebase"
+    ],
+    "explanation": "Публікує гілку та налаштовує її upstream tracking reference.",
+    "interviewAnswer": "git push -u origin branch: публікує гілку та налаштовує її upstream tracking reference.",
+    "tags": [
+      "remotes",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-067-remote-tracking",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає origin/main у Git?",
+      "Яке твердження найточніше описує origin/main?",
+      "Оберіть правильне пояснення для origin/main."
+    ],
+    "correctAnswers": [
+      "є локальним remote-tracking ref останнього відомого стану віддаленої main",
+      "origin/main є локальним remote-tracking ref останнього відомого стану віддаленої main"
+    ],
+    "wrongAnswers": [
+      "пересуває поточну гілку та залежно від режиму змінює index і working tree",
+      "є окремим object із message, tagger, датою та можливим підписом",
+      "перевіряє коректність, ризики, читабельність і тести до інтеграції",
+      "є поточним розгорнутим станом файлів, який користувач редагує",
+      "видаляє локальну гілку лише після перевірки, що вона merged",
+      "надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію"
+    ],
+    "explanation": "Є локальним remote-tracking ref останнього відомого стану віддаленої main.",
+    "interviewAnswer": "origin/main: є локальним remote-tracking ref останнього відомого стану віддаленої main.",
+    "tags": [
+      "remotes",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-068-fetch-prune",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git fetch --prune у Git?",
+      "Яке твердження найточніше описує git fetch --prune?",
+      "Оберіть правильне пояснення для git fetch --prune."
+    ],
+    "correctAnswers": [
+      "видаляє застарілі remote-tracking refs, яких більше немає на remote",
+      "git fetch --prune видаляє застарілі remote-tracking refs, яких більше немає на remote"
+    ],
+    "wrongAnswers": [
+      "пересуває HEAD, залишаючи index і working tree без змін",
+      "надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично",
+      "ізолює задачу в окремій короткоживучій гілці",
+      "зберігає підготовлений snapshot змін для наступного commit",
+      "примусово видаляє локальне посилання гілки без перевірки merge",
+      "задає віддалену гілку за замовчуванням для pull і status-порівняння"
+    ],
+    "explanation": "Видаляє застарілі remote-tracking refs, яких більше немає на remote.",
+    "interviewAnswer": "git fetch --prune: видаляє застарілі remote-tracking refs, яких більше немає на remote.",
+    "tags": [
+      "remotes",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-069-delete-remote-branch",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git push origin --delete branch у Git?",
+      "Яке твердження найточніше описує git push origin --delete branch?",
+      "Оберіть правильне пояснення для git push origin --delete branch."
+    ],
+    "correctAnswers": [
+      "видаляє branch reference на вказаному remote",
+      "git push origin --delete branch видаляє branch reference на вказаному remote"
+    ],
+    "wrongAnswers": [
+      "пересуває HEAD і скидає index, але залишає working tree",
+      "криптографічно підтверджує автора release-позначки",
+      "використовує часту інтеграцію малих змін у головну гілку та короткі branches",
+      "є незмінним snapshot із повідомленням, авторством і посиланням на батьків",
+      "означає, що HEAD вказує прямо на commit, а не на branch reference",
+      "публікує гілку та налаштовує її upstream tracking reference"
+    ],
+    "explanation": "Видаляє branch reference на вказаному remote.",
+    "interviewAnswer": "git push origin --delete branch: видаляє branch reference на вказаному remote.",
+    "tags": [
+      "remotes",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-070-force-push",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git push --force у Git?",
+      "Яке твердження найточніше описує git push --force?",
+      "Оберіть правильне пояснення для git push --force."
+    ],
+    "correctAnswers": [
+      "перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим",
+      "git push --force перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим"
+    ],
+    "wrongAnswers": [
+      "пересуває HEAD та перезаписує index і tracked working tree файли",
+      "застосовує зміни вибраного commit поверх поточної гілки як новий commit",
+      "використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки",
+      "показує стан tracked, untracked, staged і modified файлів",
+      "може стати недосяжним після перемикання, якщо не створити гілку або tag",
+      "є локальним remote-tracking ref останнього відомого стану віддаленої main"
+    ],
+    "explanation": "Перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим.",
+    "interviewAnswer": "git push --force: перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим.",
+    "tags": [
+      "remotes",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-071-force-lease",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git push --force-with-lease у Git?",
+      "Яке твердження найточніше описує git push --force-with-lease?",
+      "Оберіть правильне пояснення для git push --force-with-lease."
+    ],
+    "correctAnswers": [
+      "перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню",
+      "git push --force-with-lease перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню"
+    ],
+    "wrongAnswers": [
+      "полягає у втраті незбережених tracked-змін робочого дерева",
+      "розв'язується staging результату та виконанням cherry-pick --continue",
+      "створює один commit у цільовій гілці з усіх змін PR",
+      "додає вибраний поточний вміст файлів до staging area",
+      "є основною гілкою, яку платформа використовує для clone, PR та налаштувань",
+      "видаляє застарілі remote-tracking refs, яких більше немає на remote"
+    ],
+    "explanation": "Перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню.",
+    "interviewAnswer": "git push --force-with-lease: перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню.",
+    "tags": [
+      "remotes",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-072-pull-rebase",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git pull --rebase у Git?",
+      "Яке твердження найточніше описує git pull --rebase?",
+      "Оберіть правильне пояснення для git pull --rebase."
+    ],
+    "correctAnswers": [
+      "після fetch переносить локальні commits поверх оновленого upstream",
+      "git pull --rebase після fetch переносить локальні commits поверх оновленого upstream"
+    ],
+    "wrongAnswers": [
+      "додає зворотний commit без переписування історії, тоді як reset переміщує ref",
+      "виконує бінарний пошук першого поганого commit між good і bad точками",
+      "додає commits PR лінійно поверх цільової гілки без merge commit",
+      "дозволяє інтерактивно stage-ити окремі частини змін",
+      "інтегрує історію вказаної гілки в поточну гілку",
+      "видаляє branch reference на вказаному remote"
+    ],
+    "explanation": "Після fetch переносить локальні commits поверх оновленого upstream.",
+    "interviewAnswer": "git pull --rebase: після fetch переносить локальні commits поверх оновленого upstream.",
+    "tags": [
+      "remotes",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-073-fork",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає fork у Git?",
+      "Яке твердження найточніше описує fork?",
+      "Оберіть правильне пояснення для fork."
+    ],
+    "correctAnswers": [
+      "є серверною копією репозиторію у власному просторі користувача або організації",
+      "fork є серверною копією репозиторію у власному просторі користувача або організації"
+    ],
+    "wrongAnswers": [
+      "замінює останній commit новим із оновленим snapshot або message",
+      "автоматизує пошук регресії командою або тестовим скриптом",
+      "обмежує прямий push, force push або merge без review і status checks",
+      "створює commit із поточного вмісту staging area",
+      "просто пересуває branch pointer вперед, коли історія не розійшлася",
+      "перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим"
+    ],
+    "explanation": "Є серверною копією репозиторію у власному просторі користувача або організації.",
+    "interviewAnswer": "fork: є серверною копією репозиторію у власному просторі користувача або організації.",
+    "tags": [
+      "collaboration",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-074-restore",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git restore file у Git?",
+      "Яке твердження найточніше описує git restore file?",
+      "Оберіть правильне пояснення для git restore file."
+    ],
+    "correctAnswers": [
+      "відновлює working tree файл із index або іншого вказаного джерела",
+      "git restore file відновлює working tree файл із index або іншого вказаного джерела"
+    ],
+    "wrongAnswers": [
+      "переписує його ID і потребує узгодженого force push",
+      "дозволяє мати кілька working trees одного репозиторію для різних гілок",
+      "вимагають успішного CI до merge",
+      "коротко пояснює намір зміни та за потреби причину в тілі",
+      "має два або більше батьків і зберігає точку об'єднання історій",
+      "перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню"
+    ],
+    "explanation": "Відновлює working tree файл із index або іншого вказаного джерела.",
+    "interviewAnswer": "git restore file: відновлює working tree файл із index або іншого вказаного джерела.",
+    "tags": [
+      "undo",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-075-restore-staged",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git restore --staged file у Git?",
+      "Яке твердження найточніше описує git restore --staged file?",
+      "Оберіть правильне пояснення для git restore --staged file."
+    ],
+    "correctAnswers": [
+      "прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree",
+      "git restore --staged file прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree"
+    ],
+    "wrongAnswers": [
+      "показує локальну історію переміщень refs і допомагає відновити загублений commit",
+      "зберігає посилання на конкретний commit іншого репозиторію",
+      "публікує роботу для раннього обговорення, але позначає її неготовою до merge",
+      "показує unstaged-різницю між working tree та index за замовчуванням",
+      "примусово створює merge commit навіть за можливості fast-forward",
+      "після fetch переносить локальні commits поверх оновленого upstream"
+    ],
+    "explanation": "Прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree.",
+    "interviewAnswer": "git restore --staged file: прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree.",
+    "tags": [
+      "undo",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-076-revert",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git revert у Git?",
+      "Яке твердження найточніше описує git revert?",
+      "Оберіть правильне пояснення для git revert."
+    ],
+    "correctAnswers": [
+      "створює новий commit, що скасовує зміни вибраного commit",
+      "git revert створює новий commit, що скасовує зміни вибраного commit"
+    ],
+    "wrongAnswers": [
+      "тимчасово зберігає tracked-зміни та очищає working tree",
+      "ініціалізує та checkout-ить записані commits вкладених submodules",
+      "легше перевіряється, тестується та безпечніше інтегрується",
+      "показує різницю між staging area та поточним HEAD",
+      "виникає, коли Git не може автоматично узгодити конкуруючі зміни",
+      "є серверною копією репозиторію у власному просторі користувача або організації"
+    ],
+    "explanation": "Створює новий commit, що скасовує зміни вибраного commit.",
+    "interviewAnswer": "git revert: створює новий commit, що скасовує зміни вибраного commit.",
+    "tags": [
+      "undo",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-077-revert-public",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає revert у спільній історії у Git?",
+      "Яке твердження найточніше описує revert у спільній історії?",
+      "Оберіть правильне пояснення для revert у спільній історії."
+    ],
+    "correctAnswers": [
+      "є безпечнішим за переписування, бо зберігає наявні commits",
+      "revert у спільній історії є безпечнішим за переписування, бо зберігає наявні commits"
+    ],
+    "wrongAnswers": [
+      "додає до stash також untracked-файли",
+      "вбудовує історію іншого проєкту в підкаталог без окремого .git усередині",
+      "залишається доступним у старих commits після звичайного видалення з останньої версії",
+      "показує історію commits поточної гілки з доступними форматами й фільтрами",
+      "позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони",
+      "відновлює working tree файл із index або іншого вказаного джерела"
+    ],
+    "explanation": "Є безпечнішим за переписування, бо зберігає наявні commits.",
+    "interviewAnswer": "revert у спільній історії: є безпечнішим за переписування, бо зберігає наявні commits.",
+    "tags": [
+      "undo",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-078-reset",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git reset у Git?",
+      "Яке твердження найточніше описує git reset?",
+      "Оберіть правильне пояснення для git reset."
+    ],
+    "correctAnswers": [
+      "пересуває поточну гілку та залежно від режиму змінює index і working tree",
+      "git reset пересуває поточну гілку та залежно від режиму змінює index і working tree"
+    ],
+    "wrongAnswers": [
+      "показує доступні stash entries",
+      "переписує велику частину історії для видалення секретів або зміни структури",
+      "вимагають негайної ротації credential, а потім за потреби очищення історії",
+      "показує конкретний Git-об'єкт, зазвичай commit і його patch",
+      "вимагає відредагувати правильний результат, stage-ити файл і завершити merge",
+      "прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree"
+    ],
+    "explanation": "Пересуває поточну гілку та залежно від режиму змінює index і working tree.",
+    "interviewAnswer": "git reset: пересуває поточну гілку та залежно від режиму змінює index і working tree.",
+    "tags": [
+      "undo",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-079-reset-soft",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git reset --soft у Git?",
+      "Яке твердження найточніше описує git reset --soft?",
+      "Оберіть правильне пояснення для git reset --soft."
+    ],
+    "correctAnswers": [
+      "пересуває HEAD, залишаючи index і working tree без змін",
+      "git reset --soft пересуває HEAD, залишаючи index і working tree без змін"
+    ],
+    "wrongAnswers": [
+      "застосовує stash, залишаючи його у списку",
+      "очищує та пакує недосяжні й розрізнені objects для оптимізації сховища",
+      "узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff",
+      "показує останній commit і автора для кожного рядка файлу",
+      "намагається повернути стан до початку незавершеного merge",
+      "створює новий commit, що скасовує зміни вибраного commit"
+    ],
+    "explanation": "Пересуває HEAD, залишаючи index і working tree без змін.",
+    "interviewAnswer": "git reset --soft: пересуває HEAD, залишаючи index і working tree без змін.",
+    "tags": [
+      "undo",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-080-reset-mixed",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git reset --mixed у Git?",
+      "Яке твердження найточніше описує git reset --mixed?",
+      "Оберіть правильне пояснення для git reset --mixed."
+    ],
+    "correctAnswers": [
+      "пересуває HEAD і скидає index, але залишає working tree",
+      "git reset --mixed пересуває HEAD і скидає index, але залишає working tree"
+    ],
+    "wrongAnswers": [
+      "застосовує stash і видаляє його після успішного застосування",
+      "зберігає вміст файлу без імені та файлового шляху",
+      "задає атрибути шляхів, зокрема text normalization, diff і merge drivers",
+      "групує commits за авторами або іншими критеріями для огляду історії",
+      "означають відповідно поточну сторону та сторону, яку інтегрують",
+      "є безпечнішим за переписування, бо зберігає наявні commits"
+    ],
+    "explanation": "Пересуває HEAD і скидає index, але залишає working tree.",
+    "interviewAnswer": "git reset --mixed: пересуває HEAD і скидає index, але залишає working tree.",
+    "tags": [
+      "undo",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-081-reset-hard",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git reset --hard у Git?",
+      "Яке твердження найточніше описує git reset --hard?",
+      "Оберіть правильне пояснення для git reset --hard."
+    ],
+    "correctAnswers": [
+      "пересуває HEAD та перезаписує index і tracked working tree файли",
+      "git reset --hard пересуває HEAD та перезаписує index і tracked working tree файли"
+    ],
+    "wrongAnswers": [
+      "видаляє вибраний stash entry",
+      "зберігає імена, режими та посилання на blobs або вкладені trees",
+      "включають system, global, local і worktree з відповідними пріоритетами",
+      "вже відомий Git і може бути unmodified, modified або staged",
+      "порівнює дві вершини з їхнім спільним ancestor для побудови результату",
+      "пересуває поточну гілку та залежно від режиму змінює index і working tree"
+    ],
+    "explanation": "Пересуває HEAD та перезаписує index і tracked working tree файли.",
+    "interviewAnswer": "git reset --hard: пересуває HEAD та перезаписує index і tracked working tree файли.",
+    "tags": [
+      "undo",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-082-reset-danger",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає ризик reset --hard у Git?",
+      "Яке твердження найточніше описує ризик reset --hard?",
+      "Оберіть правильне пояснення для ризик reset --hard."
+    ],
+    "correctAnswers": [
+      "полягає у втраті незбережених tracked-змін робочого дерева",
+      "ризик reset --hard полягає у втраті незбережених tracked-змін робочого дерева"
+    ],
+    "wrongAnswers": [
+      "створює гілку на початковому commit stash і застосовує зміни там",
+      "містить tree, parent commits, автора, committer і message",
+      "створює скорочення для часто використовуваної Git-команди",
+      "існує у working tree, але ще не доданий до історії Git",
+      "переносить commits поточної гілки на нову основу, створюючи нові commits",
+      "пересуває HEAD, залишаючи index і working tree без змін"
+    ],
+    "explanation": "Полягає у втраті незбережених tracked-змін робочого дерева.",
+    "interviewAnswer": "ризик reset --hard: полягає у втраті незбережених tracked-змін робочого дерева.",
+    "tags": [
+      "undo",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-083-revert-vs-reset",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає revert порівняно з reset у Git?",
+      "Яке твердження найточніше описує revert порівняно з reset?",
+      "Оберіть правильне пояснення для revert порівняно з reset."
+    ],
+    "correctAnswers": [
+      "додає зворотний commit без переписування історії, тоді як reset переміщує ref",
+      "revert порівняно з reset додає зворотний commit без переписування історії, тоді як reset переміщує ref"
+    ],
+    "wrongAnswers": [
+      "є стабільним іменованим посиланням на конкретний object, часто release commit",
+      "ідентифікує вміст object криптографічним hash",
+      "запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично",
+      "описує шаблони навмисно не відстежуваних файлів",
+      "переписує commit IDs, бо створює нові commit objects",
+      "пересуває HEAD і скидає index, але залишає working tree"
+    ],
+    "explanation": "Додає зворотний commit без переписування історії, тоді як reset переміщує ref.",
+    "interviewAnswer": "revert порівняно з reset: додає зворотний commit без переписування історії, тоді як reset переміщує ref.",
+    "tags": [
+      "undo",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-084-amend",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git commit --amend у Git?",
+      "Яке твердження найточніше описує git commit --amend?",
+      "Оберіть правильне пояснення для git commit --amend."
+    ],
+    "correctAnswers": [
+      "замінює останній commit новим із оновленим snapshot або message",
+      "git commit --amend замінює останній commit новим із оновленим snapshot або message"
+    ],
+    "wrongAnswers": [
+      "є простим ref без окремого tag object і metadata",
+      "означає, що будь-яка зміна вмісту створює object з іншим ID",
+      "перевіряє staged snapshot перед створенням commit",
+      "не припиняє відстеження файлу, який уже є в index",
+      "може спричинити дублювання та конфлікти для інших розробників",
+      "пересуває HEAD та перезаписує index і tracked working tree файли"
+    ],
+    "explanation": "Замінює останній commit новим із оновленим snapshot або message.",
+    "interviewAnswer": "git commit --amend: замінює останній commit новим із оновленим snapshot або message.",
+    "tags": [
+      "history",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-085-amend-pushed",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає amend уже pushed commit у Git?",
+      "Яке твердження найточніше описує amend уже pushed commit?",
+      "Оберіть правильне пояснення для amend уже pushed commit."
+    ],
+    "correctAnswers": [
+      "переписує його ID і потребує узгодженого force push",
+      "amend уже pushed commit переписує його ID і потребує узгодженого force push"
+    ],
+    "wrongAnswers": [
+      "є окремим object із message, tagger, датою та можливим підписом",
+      "є рухомим іменем, що вказує на object ID, наприклад branch або tag",
+      "є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити",
+      "видаляє шлях з index, але зазвичай залишає файл у working tree",
+      "продовжує rebase після розв'язання та staging конфліктів",
+      "полягає у втраті незбережених tracked-змін робочого дерева"
+    ],
+    "explanation": "Переписує його ID і потребує узгодженого force push.",
+    "interviewAnswer": "amend уже pushed commit: переписує його ID і потребує узгодженого force push.",
+    "tags": [
+      "history",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-086-reflog",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git reflog у Git?",
+      "Яке твердження найточніше описує git reflog?",
+      "Оберіть правильне пояснення для git reflog."
+    ],
+    "correctAnswers": [
+      "показує локальну історію переміщень refs і допомагає відновити загублений commit",
+      "git reflog показує локальну історію переміщень refs і допомагає відновити загублений commit"
+    ],
+    "wrongAnswers": [
+      "надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично",
+      "вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main",
+      "запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його",
+      "видаляє tracked-файл із working tree та stage-ить видалення",
+      "скасовує поточний rebase і повертає початковий стан гілки",
+      "додає зворотний commit без переписування історії, тоді як reset переміщує ref"
+    ],
+    "explanation": "Показує локальну історію переміщень refs і допомагає відновити загублений commit.",
+    "interviewAnswer": "git reflog: показує локальну історію переміщень refs і допомагає відновити загублений commit.",
+    "tags": [
+      "recovery",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-087-stash",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git stash у Git?",
+      "Яке твердження найточніше описує git stash?",
+      "Оберіть правильне пояснення для git stash."
+    ],
+    "correctAnswers": [
+      "тимчасово зберігає tracked-зміни та очищає working tree",
+      "git stash тимчасово зберігає tracked-зміни та очищає working tree"
+    ],
+    "wrongAnswers": [
+      "криптографічно підтверджує автора release-позначки",
+      "є commit, до якого можна дійти переходами через parent links",
+      "дозволяє перевірити криптографічний підпис автора або системи підписання",
+      "переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю",
+      "дозволяє reorder, squash, edit, reword або drop локальні commits",
+      "замінює останній commit новим із оновленим snapshot або message"
+    ],
+    "explanation": "Тимчасово зберігає tracked-зміни та очищає working tree.",
+    "interviewAnswer": "git stash: тимчасово зберігає tracked-зміни та очищає working tree.",
+    "tags": [
+      "stash",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-088-stash-untracked",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git stash -u у Git?",
+      "Яке твердження найточніше описує git stash -u?",
+      "Оберіть правильне пояснення для git stash -u."
+    ],
+    "correctAnswers": [
+      "додає до stash також untracked-файли",
+      "git stash -u додає до stash також untracked-файли"
+    ],
+    "wrongAnswers": [
+      "застосовує зміни вибраного commit поверх поточної гілки як новий commit",
+      "знаходить найкращого спільного ancestor двох commits",
+      "зберігає історію змін, авторство та дозволяє паралельну роботу над кодом",
+      "є символічним посиланням на поточну гілку або конкретний commit",
+      "об'єднує кілька commits в один новий commit",
+      "переписує його ID і потребує узгодженого force push"
+    ],
+    "explanation": "Додає до stash також untracked-файли.",
+    "interviewAnswer": "git stash -u: додає до stash також untracked-файли.",
+    "tags": [
+      "stash",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-089-stash-list",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git stash list у Git?",
+      "Яке твердження найточніше описує git stash list?",
+      "Оберіть правильне пояснення для git stash list."
+    ],
+    "correctAnswers": [
+      "показує доступні stash entries",
+      "git stash list показує доступні stash entries"
+    ],
+    "wrongAnswers": [
+      "розв'язується staging результату та виконанням cherry-pick --continue",
+      "є унікальним достатнім префіксом повного object ID у поточному репозиторії",
+      "надає кожному clone повну локальну історію репозиторію",
+      "є рухомим посиланням на останній commit лінії розробки",
+      "позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message",
+      "показує локальну історію переміщень refs і допомагає відновити загублений commit"
+    ],
+    "explanation": "Показує доступні stash entries.",
+    "interviewAnswer": "git stash list: показує доступні stash entries.",
+    "tags": [
+      "stash",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-090-stash-apply",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git stash apply у Git?",
+      "Яке твердження найточніше описує git stash apply?",
+      "Оберіть правильне пояснення для git stash apply."
+    ],
+    "correctAnswers": [
+      "застосовує stash, залишаючи його у списку",
+      "git stash apply застосовує stash, залишаючи його у списку"
+    ],
+    "wrongAnswers": [
+      "виконує бінарний пошук першого поганого commit між good і bad точками",
+      "є платформним запитом на review та інтеграцію змін однієї гілки в іншу",
+      "містить робочі файли та базу історії в каталозі .git",
+      "створює нову гілку на поточному commit без перемикання",
+      "зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження",
+      "тимчасово зберігає tracked-зміни та очищає working tree"
+    ],
+    "explanation": "Застосовує stash, залишаючи його у списку.",
+    "interviewAnswer": "git stash apply: застосовує stash, залишаючи його у списку.",
+    "tags": [
+      "stash",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-091-stash-pop",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає git stash pop у Git?",
+      "Яке твердження найточніше описує git stash pop?",
+      "Оберіть правильне пояснення для git stash pop."
+    ],
+    "correctAnswers": [
+      "застосовує stash і видаляє його після успішного застосування",
+      "git stash pop застосовує stash і видаляє його після успішного застосування"
+    ],
+    "wrongAnswers": [
+      "автоматизує пошук регресії командою або тестовим скриптом",
+      "перевіряє коректність, ризики, читабельність і тести до інтеграції",
+      "створює новий Git-репозиторій у поточному каталозі",
+      "перемикає working tree та HEAD на існуючу гілку",
+      "є локальним коротким ім'ям для URL іншого Git-репозиторію",
+      "додає до stash також untracked-файли"
+    ],
+    "explanation": "Застосовує stash і видаляє його після успішного застосування.",
+    "interviewAnswer": "git stash pop: застосовує stash і видаляє його після успішного застосування.",
+    "tags": [
+      "stash",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-092-stash-drop",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git stash drop у Git?",
+      "Яке твердження найточніше описує git stash drop?",
+      "Оберіть правильне пояснення для git stash drop."
+    ],
+    "correctAnswers": [
+      "видаляє вибраний stash entry",
+      "git stash drop видаляє вибраний stash entry"
+    ],
+    "wrongAnswers": [
+      "дозволяє мати кілька working trees одного репозиторію для різних гілок",
+      "ізолює задачу в окремій короткоживучій гілці",
+      "створює локальну копію віддаленого репозиторію та налаштовує remote",
+      "створює нову гілку й одразу перемикається на неї",
+      "показує налаштовані remotes та їхні fetch і push URLs",
+      "показує доступні stash entries"
+    ],
+    "explanation": "Видаляє вибраний stash entry.",
+    "interviewAnswer": "git stash drop: видаляє вибраний stash entry.",
+    "tags": [
+      "stash",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-093-stash-branch",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git stash branch у Git?",
+      "Яке твердження найточніше описує git stash branch?",
+      "Оберіть правильне пояснення для git stash branch."
+    ],
+    "correctAnswers": [
+      "створює гілку на початковому commit stash і застосовує зміни там",
+      "git stash branch створює гілку на початковому commit stash і застосовує зміни там"
+    ],
+    "wrongAnswers": [
+      "зберігає посилання на конкретний commit іншого репозиторію",
+      "використовує часту інтеграцію малих змін у головну гілку та короткі branches",
+      "є поточним розгорнутим станом файлів, який користувач редагує",
+      "історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій",
+      "є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git",
+      "застосовує stash, залишаючи його у списку"
+    ],
+    "explanation": "Створює гілку на початковому commit stash і застосовує зміни там.",
+    "interviewAnswer": "git stash branch: створює гілку на початковому commit stash і застосовує зміни там.",
+    "tags": [
+      "stash",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-094-tag",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає Git tag у Git?",
+      "Яке твердження найточніше описує Git tag?",
+      "Оберіть правильне пояснення для Git tag."
+    ],
+    "correctAnswers": [
+      "є стабільним іменованим посиланням на конкретний object, часто release commit",
+      "Git tag є стабільним іменованим посиланням на конкретний object, часто release commit"
+    ],
+    "wrongAnswers": [
+      "ініціалізує та checkout-ить записані commits вкладених submodules",
+      "використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки",
+      "зберігає підготовлений snapshot змін для наступного commit",
+      "показує локальні гілки та позначає поточну",
+      "часто вказує на оригінальний репозиторій, від якого створено fork",
+      "застосовує stash і видаляє його після успішного застосування"
+    ],
+    "explanation": "Є стабільним іменованим посиланням на конкретний object, часто release commit.",
+    "interviewAnswer": "Git tag: є стабільним іменованим посиланням на конкретний object, часто release commit.",
+    "tags": [
+      "tags",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-095-lightweight-tag",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає lightweight tag у Git?",
+      "Яке твердження найточніше описує lightweight tag?",
+      "Оберіть правильне пояснення для lightweight tag."
+    ],
+    "correctAnswers": [
+      "є простим ref без окремого tag object і metadata",
+      "lightweight tag є простим ref без окремого tag object і metadata"
+    ],
+    "wrongAnswers": [
+      "вбудовує історію іншого проєкту в підкаталог без окремого .git усередині",
+      "створює один commit у цільовій гілці з усіх змін PR",
+      "є незмінним snapshot із повідомленням, авторством і посиланням на батьків",
+      "видаляє локальну гілку лише після перевірки, що вона merged",
+      "завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку",
+      "видаляє вибраний stash entry"
+    ],
+    "explanation": "Є простим ref без окремого tag object і metadata.",
+    "interviewAnswer": "lightweight tag: є простим ref без окремого tag object і metadata.",
+    "tags": [
+      "tags",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-096-annotated-tag",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає annotated tag у Git?",
+      "Яке твердження найточніше описує annotated tag?",
+      "Оберіть правильне пояснення для annotated tag."
+    ],
+    "correctAnswers": [
+      "є окремим object із message, tagger, датою та можливим підписом",
+      "annotated tag є окремим object із message, tagger, датою та можливим підписом"
+    ],
+    "wrongAnswers": [
+      "переписує велику частину історії для видалення секретів або зміни структури",
+      "додає commits PR лінійно поверх цільової гілки без merge commit",
+      "показує стан tracked, untracked, staged і modified файлів",
+      "примусово видаляє локальне посилання гілки без перевірки merge",
+      "виконує fetch і потім інтегрує upstream через merge або rebase",
+      "створює гілку на початковому commit stash і застосовує зміни там"
+    ],
+    "explanation": "Є окремим object із message, tagger, датою та можливим підписом.",
+    "interviewAnswer": "annotated tag: є окремим object із message, tagger, датою та можливим підписом.",
+    "tags": [
+      "tags",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-097-push-tags",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git push --tags у Git?",
+      "Яке твердження найточніше описує git push --tags?",
+      "Оберіть правильне пояснення для git push --tags."
+    ],
+    "correctAnswers": [
+      "надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично",
+      "git push --tags надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично"
+    ],
+    "wrongAnswers": [
+      "очищує та пакує недосяжні й розрізнені objects для оптимізації сховища",
+      "обмежує прямий push, force push або merge без review і status checks",
+      "додає вибраний поточний вміст файлів до staging area",
+      "означає, що HEAD вказує прямо на commit, а не на branch reference",
+      "надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію",
+      "є стабільним іменованим посиланням на конкретний object, часто release commit"
+    ],
+    "explanation": "Надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично.",
+    "interviewAnswer": "git push --tags: надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично.",
+    "tags": [
+      "tags",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-098-signed-tag",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає підписаний tag у Git?",
+      "Яке твердження найточніше описує підписаний tag?",
+      "Оберіть правильне пояснення для підписаний tag."
+    ],
+    "correctAnswers": [
+      "криптографічно підтверджує автора release-позначки",
+      "підписаний tag криптографічно підтверджує автора release-позначки"
+    ],
+    "wrongAnswers": [
+      "зберігає вміст файлу без імені та файлового шляху",
+      "вимагають успішного CI до merge",
+      "дозволяє інтерактивно stage-ити окремі частини змін",
+      "може стати недосяжним після перемикання, якщо не створити гілку або tag",
+      "задає віддалену гілку за замовчуванням для pull і status-порівняння",
+      "є простим ref без окремого tag object і metadata"
+    ],
+    "explanation": "Криптографічно підтверджує автора release-позначки.",
+    "interviewAnswer": "підписаний tag: криптографічно підтверджує автора release-позначки.",
+    "tags": [
+      "tags",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-099-cherry-pick",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git cherry-pick у Git?",
+      "Яке твердження найточніше описує git cherry-pick?",
+      "Оберіть правильне пояснення для git cherry-pick."
+    ],
+    "correctAnswers": [
+      "застосовує зміни вибраного commit поверх поточної гілки як новий commit",
+      "git cherry-pick застосовує зміни вибраного commit поверх поточної гілки як новий commit"
+    ],
+    "wrongAnswers": [
+      "зберігає імена, режими та посилання на blobs або вкладені trees",
+      "публікує роботу для раннього обговорення, але позначає її неготовою до merge",
+      "створює commit із поточного вмісту staging area",
+      "є основною гілкою, яку платформа використовує для clone, PR та налаштувань",
+      "публікує гілку та налаштовує її upstream tracking reference",
+      "є окремим object із message, tagger, датою та можливим підписом"
+    ],
+    "explanation": "Застосовує зміни вибраного commit поверх поточної гілки як новий commit.",
+    "interviewAnswer": "git cherry-pick: застосовує зміни вибраного commit поверх поточної гілки як новий commit.",
+    "tags": [
+      "history",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-100-cherry-conflict",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає конфлікт cherry-pick у Git?",
+      "Яке твердження найточніше описує конфлікт cherry-pick?",
+      "Оберіть правильне пояснення для конфлікт cherry-pick."
+    ],
+    "correctAnswers": [
+      "розв'язується staging результату та виконанням cherry-pick --continue",
+      "конфлікт cherry-pick розв'язується staging результату та виконанням cherry-pick --continue"
+    ],
+    "wrongAnswers": [
+      "містить tree, parent commits, автора, committer і message",
+      "легше перевіряється, тестується та безпечніше інтегрується",
+      "коротко пояснює намір зміни та за потреби причину в тілі",
+      "інтегрує історію вказаної гілки в поточну гілку",
+      "є локальним remote-tracking ref останнього відомого стану віддаленої main",
+      "надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично"
+    ],
+    "explanation": "Розв'язується staging результату та виконанням cherry-pick --continue.",
+    "interviewAnswer": "конфлікт cherry-pick: розв'язується staging результату та виконанням cherry-pick --continue.",
+    "tags": [
+      "conflicts",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-101-bisect",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git bisect у Git?",
+      "Яке твердження найточніше описує git bisect?",
+      "Оберіть правильне пояснення для git bisect."
+    ],
+    "correctAnswers": [
+      "виконує бінарний пошук першого поганого commit між good і bad точками",
+      "git bisect виконує бінарний пошук першого поганого commit між good і bad точками"
+    ],
+    "wrongAnswers": [
+      "ідентифікує вміст object криптографічним hash",
+      "залишається доступним у старих commits після звичайного видалення з останньої версії",
+      "показує unstaged-різницю між working tree та index за замовчуванням",
+      "просто пересуває branch pointer вперед, коли історія не розійшлася",
+      "видаляє застарілі remote-tracking refs, яких більше немає на remote",
+      "криптографічно підтверджує автора release-позначки"
+    ],
+    "explanation": "Виконує бінарний пошук першого поганого commit між good і bad точками.",
+    "interviewAnswer": "git bisect: виконує бінарний пошук першого поганого commit між good і bad точками.",
+    "tags": [
+      "debugging",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-102-bisect-run",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git bisect run у Git?",
+      "Яке твердження найточніше описує git bisect run?",
+      "Оберіть правильне пояснення для git bisect run."
+    ],
+    "correctAnswers": [
+      "автоматизує пошук регресії командою або тестовим скриптом",
+      "git bisect run автоматизує пошук регресії командою або тестовим скриптом"
+    ],
+    "wrongAnswers": [
+      "означає, що будь-яка зміна вмісту створює object з іншим ID",
+      "вимагають негайної ротації credential, а потім за потреби очищення історії",
+      "показує різницю між staging area та поточним HEAD",
+      "має два або більше батьків і зберігає точку об'єднання історій",
+      "видаляє branch reference на вказаному remote",
+      "застосовує зміни вибраного commit поверх поточної гілки як новий commit"
+    ],
+    "explanation": "Автоматизує пошук регресії командою або тестовим скриптом.",
+    "interviewAnswer": "git bisect run: автоматизує пошук регресії командою або тестовим скриптом.",
+    "tags": [
+      "debugging",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-103-worktree",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git worktree у Git?",
+      "Яке твердження найточніше описує git worktree?",
+      "Оберіть правильне пояснення для git worktree."
+    ],
+    "correctAnswers": [
+      "дозволяє мати кілька working trees одного репозиторію для різних гілок",
+      "git worktree дозволяє мати кілька working trees одного репозиторію для різних гілок"
+    ],
+    "wrongAnswers": [
+      "є рухомим іменем, що вказує на object ID, наприклад branch або tag",
+      "узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff",
+      "показує історію commits поточної гілки з доступними форматами й фільтрами",
+      "примусово створює merge commit навіть за можливості fast-forward",
+      "перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим",
+      "розв'язується staging результату та виконанням cherry-pick --continue"
+    ],
+    "explanation": "Дозволяє мати кілька working trees одного репозиторію для різних гілок.",
+    "interviewAnswer": "git worktree: дозволяє мати кілька working trees одного репозиторію для різних гілок.",
+    "tags": [
+      "workflow",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-104-submodule",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає Git submodule у Git?",
+      "Яке твердження найточніше описує Git submodule?",
+      "Оберіть правильне пояснення для Git submodule."
+    ],
+    "correctAnswers": [
+      "зберігає посилання на конкретний commit іншого репозиторію",
+      "Git submodule зберігає посилання на конкретний commit іншого репозиторію"
+    ],
+    "wrongAnswers": [
+      "вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main",
+      "задає атрибути шляхів, зокрема text normalization, diff і merge drivers",
+      "показує конкретний Git-об'єкт, зазвичай commit і його patch",
+      "виникає, коли Git не може автоматично узгодити конкуруючі зміни",
+      "перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню",
+      "виконує бінарний пошук першого поганого commit між good і bad точками"
+    ],
+    "explanation": "Зберігає посилання на конкретний commit іншого репозиторію.",
+    "interviewAnswer": "Git submodule: зберігає посилання на конкретний commit іншого репозиторію.",
+    "tags": [
+      "dependencies",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-105-submodule-update",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git submodule update --init --recursive у Git?",
+      "Яке твердження найточніше описує git submodule update --init --recursive?",
+      "Оберіть правильне пояснення для git submodule update --init --recursive."
+    ],
+    "correctAnswers": [
+      "ініціалізує та checkout-ить записані commits вкладених submodules",
+      "git submodule update --init --recursive ініціалізує та checkout-ить записані commits вкладених submodules"
+    ],
+    "wrongAnswers": [
+      "є commit, до якого можна дійти переходами через parent links",
+      "включають system, global, local і worktree з відповідними пріоритетами",
+      "показує останній commit і автора для кожного рядка файлу",
+      "позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони",
+      "після fetch переносить локальні commits поверх оновленого upstream",
+      "автоматизує пошук регресії командою або тестовим скриптом"
+    ],
+    "explanation": "Ініціалізує та checkout-ить записані commits вкладених submodules.",
+    "interviewAnswer": "git submodule update --init --recursive: ініціалізує та checkout-ить записані commits вкладених submodules.",
+    "tags": [
+      "dependencies",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-106-subtree",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає Git subtree у Git?",
+      "Яке твердження найточніше описує Git subtree?",
+      "Оберіть правильне пояснення для Git subtree."
+    ],
+    "correctAnswers": [
+      "вбудовує історію іншого проєкту в підкаталог без окремого .git усередині",
+      "Git subtree вбудовує історію іншого проєкту в підкаталог без окремого .git усередині"
+    ],
+    "wrongAnswers": [
+      "знаходить найкращого спільного ancestor двох commits",
+      "створює скорочення для часто використовуваної Git-команди",
+      "групує commits за авторами або іншими критеріями для огляду історії",
+      "вимагає відредагувати правильний результат, stage-ити файл і завершити merge",
+      "є серверною копією репозиторію у власному просторі користувача або організації",
+      "дозволяє мати кілька working trees одного репозиторію для різних гілок"
+    ],
+    "explanation": "Вбудовує історію іншого проєкту в підкаталог без окремого .git усередині.",
+    "interviewAnswer": "Git subtree: вбудовує історію іншого проєкту в підкаталог без окремого .git усередині.",
+    "tags": [
+      "dependencies",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-107-filter-repo",
+    "category": "Git",
+    "difficulty": "Senior",
+    "questionVariants": [
+      "Що означає git filter-repo у Git?",
+      "Яке твердження найточніше описує git filter-repo?",
+      "Оберіть правильне пояснення для git filter-repo."
+    ],
+    "correctAnswers": [
+      "переписує велику частину історії для видалення секретів або зміни структури",
+      "git filter-repo переписує велику частину історії для видалення секретів або зміни структури"
+    ],
+    "wrongAnswers": [
+      "є унікальним достатнім префіксом повного object ID у поточному репозиторії",
+      "запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично",
+      "вже відомий Git і може бути unmodified, modified або staged",
+      "намагається повернути стан до початку незавершеного merge",
+      "відновлює working tree файл із index або іншого вказаного джерела",
+      "зберігає посилання на конкретний commit іншого репозиторію"
+    ],
+    "explanation": "Переписує велику частину історії для видалення секретів або зміни структури.",
+    "interviewAnswer": "git filter-repo: переписує велику частину історії для видалення секретів або зміни структури.",
+    "tags": [
+      "history",
+      "senior"
+    ]
+  },
+  {
+    "id": "git-108-gc",
+    "category": "Git",
+    "difficulty": "Senior",
+    "questionVariants": [
+      "Що означає git gc у Git?",
+      "Яке твердження найточніше описує git gc?",
+      "Оберіть правильне пояснення для git gc."
+    ],
+    "correctAnswers": [
+      "очищує та пакує недосяжні й розрізнені objects для оптимізації сховища",
+      "git gc очищує та пакує недосяжні й розрізнені objects для оптимізації сховища"
+    ],
+    "wrongAnswers": [
+      "є платформним запитом на review та інтеграцію змін однієї гілки в іншу",
+      "перевіряє staged snapshot перед створенням commit",
+      "існує у working tree, але ще не доданий до історії Git",
+      "означають відповідно поточну сторону та сторону, яку інтегрують",
+      "прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree",
+      "ініціалізує та checkout-ить записані commits вкладених submodules"
+    ],
+    "explanation": "Очищує та пакує недосяжні й розрізнені objects для оптимізації сховища.",
+    "interviewAnswer": "git gc: очищує та пакує недосяжні й розрізнені objects для оптимізації сховища.",
+    "tags": [
+      "internals",
+      "senior"
+    ]
+  },
+  {
+    "id": "git-109-blob",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає Git blob у Git?",
+      "Яке твердження найточніше описує Git blob?",
+      "Оберіть правильне пояснення для Git blob."
+    ],
+    "correctAnswers": [
+      "зберігає вміст файлу без імені та файлового шляху",
+      "Git blob зберігає вміст файлу без імені та файлового шляху"
+    ],
+    "wrongAnswers": [
+      "перевіряє коректність, ризики, читабельність і тести до інтеграції",
+      "є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити",
+      "описує шаблони навмисно не відстежуваних файлів",
+      "порівнює дві вершини з їхнім спільним ancestor для побудови результату",
+      "створює новий commit, що скасовує зміни вибраного commit",
+      "вбудовує історію іншого проєкту в підкаталог без окремого .git усередині"
+    ],
+    "explanation": "Зберігає вміст файлу без імені та файлового шляху.",
+    "interviewAnswer": "Git blob: зберігає вміст файлу без імені та файлового шляху.",
+    "tags": [
+      "internals",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-110-tree",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає Git tree object у Git?",
+      "Яке твердження найточніше описує Git tree object?",
+      "Оберіть правильне пояснення для Git tree object."
+    ],
+    "correctAnswers": [
+      "зберігає імена, режими та посилання на blobs або вкладені trees",
+      "Git tree object зберігає імена, режими та посилання на blobs або вкладені trees"
+    ],
+    "wrongAnswers": [
+      "ізолює задачу в окремій короткоживучій гілці",
+      "запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його",
+      "не припиняє відстеження файлу, який уже є в index",
+      "переносить commits поточної гілки на нову основу, створюючи нові commits",
+      "є безпечнішим за переписування, бо зберігає наявні commits",
+      "переписує велику частину історії для видалення секретів або зміни структури"
+    ],
+    "explanation": "Зберігає імена, режими та посилання на blobs або вкладені trees.",
+    "interviewAnswer": "Git tree object: зберігає імена, режими та посилання на blobs або вкладені trees.",
+    "tags": [
+      "internals",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-111-commit-internal",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає вміст commit object у Git?",
+      "Яке твердження найточніше описує вміст commit object?",
+      "Оберіть правильне пояснення для вміст commit object."
+    ],
+    "correctAnswers": [
+      "містить tree, parent commits, автора, committer і message",
+      "вміст commit object містить tree, parent commits, автора, committer і message"
+    ],
+    "wrongAnswers": [
+      "використовує часту інтеграцію малих змін у головну гілку та короткі branches",
+      "дозволяє перевірити криптографічний підпис автора або системи підписання",
+      "видаляє шлях з index, але зазвичай залишає файл у working tree",
+      "переписує commit IDs, бо створює нові commit objects",
+      "пересуває поточну гілку та залежно від режиму змінює index і working tree",
+      "очищує та пакує недосяжні й розрізнені objects для оптимізації сховища"
+    ],
+    "explanation": "Містить tree, parent commits, автора, committer і message.",
+    "interviewAnswer": "вміст commit object: містить tree, parent commits, автора, committer і message.",
+    "tags": [
+      "internals",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-112-hash",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає object ID Git у Git?",
+      "Яке твердження найточніше описує object ID Git?",
+      "Оберіть правильне пояснення для object ID Git."
+    ],
+    "correctAnswers": [
+      "ідентифікує вміст object криптографічним hash",
+      "object ID Git ідентифікує вміст object криптографічним hash"
+    ],
+    "wrongAnswers": [
+      "використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки",
+      "зберігає історію змін, авторство та дозволяє паралельну роботу над кодом",
+      "видаляє tracked-файл із working tree та stage-ить видалення",
+      "може спричинити дублювання та конфлікти для інших розробників",
+      "пересуває HEAD, залишаючи index і working tree без змін",
+      "зберігає вміст файлу без імені та файлового шляху"
+    ],
+    "explanation": "Ідентифікує вміст object криптографічним hash.",
+    "interviewAnswer": "object ID Git: ідентифікує вміст object криптографічним hash.",
+    "tags": [
+      "internals",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-113-immutable",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає незмінність Git objects у Git?",
+      "Яке твердження найточніше описує незмінність Git objects?",
+      "Оберіть правильне пояснення для незмінність Git objects."
+    ],
+    "correctAnswers": [
+      "означає, що будь-яка зміна вмісту створює object з іншим ID",
+      "незмінність Git objects означає, що будь-яка зміна вмісту створює object з іншим ID"
+    ],
+    "wrongAnswers": [
+      "створює один commit у цільовій гілці з усіх змін PR",
+      "надає кожному clone повну локальну історію репозиторію",
+      "переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю",
+      "продовжує rebase після розв'язання та staging конфліктів",
+      "пересуває HEAD і скидає index, але залишає working tree",
+      "зберігає імена, режими та посилання на blobs або вкладені trees"
+    ],
+    "explanation": "Означає, що будь-яка зміна вмісту створює object з іншим ID.",
+    "interviewAnswer": "незмінність Git objects: означає, що будь-яка зміна вмісту створює object з іншим ID.",
+    "tags": [
+      "internals",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-114-ref",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає Git ref у Git?",
+      "Яке твердження найточніше описує Git ref?",
+      "Оберіть правильне пояснення для Git ref."
+    ],
+    "correctAnswers": [
+      "є рухомим іменем, що вказує на object ID, наприклад branch або tag",
+      "Git ref є рухомим іменем, що вказує на object ID, наприклад branch або tag"
+    ],
+    "wrongAnswers": [
+      "додає commits PR лінійно поверх цільової гілки без merge commit",
+      "містить робочі файли та базу історії в каталозі .git",
+      "є символічним посиланням на поточну гілку або конкретний commit",
+      "скасовує поточний rebase і повертає початковий стан гілки",
+      "пересуває HEAD та перезаписує index і tracked working tree файли",
+      "містить tree, parent commits, автора, committer і message"
+    ],
+    "explanation": "Є рухомим іменем, що вказує на object ID, наприклад branch або tag.",
+    "interviewAnswer": "Git ref: є рухомим іменем, що вказує на object ID, наприклад branch або tag.",
+    "tags": [
+      "references",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-115-symbolic-ref",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає symbolic ref у Git?",
+      "Яке твердження найточніше описує symbolic ref?",
+      "Оберіть правильне пояснення для symbolic ref."
+    ],
+    "correctAnswers": [
+      "вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main",
+      "symbolic ref вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main"
+    ],
+    "wrongAnswers": [
+      "обмежує прямий push, force push або merge без review і status checks",
+      "створює новий Git-репозиторій у поточному каталозі",
+      "є рухомим посиланням на останній commit лінії розробки",
+      "дозволяє reorder, squash, edit, reword або drop локальні commits",
+      "полягає у втраті незбережених tracked-змін робочого дерева",
+      "ідентифікує вміст object криптографічним hash"
+    ],
+    "explanation": "Вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main.",
+    "interviewAnswer": "symbolic ref: вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main.",
+    "tags": [
+      "references",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-116-ancestor",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає ancestor commit у Git?",
+      "Яке твердження найточніше описує ancestor commit?",
+      "Оберіть правильне пояснення для ancestor commit."
+    ],
+    "correctAnswers": [
+      "є commit, до якого можна дійти переходами через parent links",
+      "ancestor commit є commit, до якого можна дійти переходами через parent links"
+    ],
+    "wrongAnswers": [
+      "вимагають успішного CI до merge",
+      "створює локальну копію віддаленого репозиторію та налаштовує remote",
+      "створює нову гілку на поточному commit без перемикання",
+      "об'єднує кілька commits в один новий commit",
+      "додає зворотний commit без переписування історії, тоді як reset переміщує ref",
+      "означає, що будь-яка зміна вмісту створює object з іншим ID"
+    ],
+    "explanation": "Є commit, до якого можна дійти переходами через parent links.",
+    "interviewAnswer": "ancestor commit: є commit, до якого можна дійти переходами через parent links.",
+    "tags": [
+      "history",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-117-merge-base",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає git merge-base у Git?",
+      "Яке твердження найточніше описує git merge-base?",
+      "Оберіть правильне пояснення для git merge-base."
+    ],
+    "correctAnswers": [
+      "знаходить найкращого спільного ancestor двох commits",
+      "git merge-base знаходить найкращого спільного ancestor двох commits"
+    ],
+    "wrongAnswers": [
+      "публікує роботу для раннього обговорення, але позначає її неготовою до merge",
+      "є поточним розгорнутим станом файлів, який користувач редагує",
+      "перемикає working tree та HEAD на існуючу гілку",
+      "позначає зміну для автоматичного об'єднання з попереднім commit без збереження його message",
+      "замінює останній commit новим із оновленим snapshot або message",
+      "є рухомим іменем, що вказує на object ID, наприклад branch або tag"
+    ],
+    "explanation": "Знаходить найкращого спільного ancestor двох commits.",
+    "interviewAnswer": "git merge-base: знаходить найкращого спільного ancestor двох commits.",
+    "tags": [
+      "history",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-118-sha-short",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає скорочений commit ID у Git?",
+      "Яке твердження найточніше описує скорочений commit ID?",
+      "Оберіть правильне пояснення для скорочений commit ID."
+    ],
+    "correctAnswers": [
+      "є унікальним достатнім префіксом повного object ID у поточному репозиторії",
+      "скорочений commit ID є унікальним достатнім префіксом повного object ID у поточному репозиторії"
+    ],
+    "wrongAnswers": [
+      "легше перевіряється, тестується та безпечніше інтегрується",
+      "зберігає підготовлений snapshot змін для наступного commit",
+      "створює нову гілку й одразу перемикається на неї",
+      "зберігає реальну розгалужену історію, тоді як rebase створює лінійне переписане продовження",
+      "переписує його ID і потребує узгодженого force push",
+      "вказує на інший ref, як HEAD зазвичай вказує на refs/heads/main"
+    ],
+    "explanation": "Є унікальним достатнім префіксом повного object ID у поточному репозиторії.",
+    "interviewAnswer": "скорочений commit ID: є унікальним достатнім префіксом повного object ID у поточному репозиторії.",
+    "tags": [
+      "internals",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-119-pull-request",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає Pull Request у Git?",
+      "Яке твердження найточніше описує Pull Request?",
+      "Оберіть правильне пояснення для Pull Request."
+    ],
+    "correctAnswers": [
+      "є платформним запитом на review та інтеграцію змін однієї гілки в іншу",
+      "Pull Request є платформним запитом на review та інтеграцію змін однієї гілки в іншу"
+    ],
+    "wrongAnswers": [
+      "залишається доступним у старих commits після звичайного видалення з останньої версії",
+      "є незмінним snapshot із повідомленням, авторством і посиланням на батьків",
+      "історично перемикає гілки або відновлює файли, поєднуючи кілька різних операцій",
+      "є локальним коротким ім'ям для URL іншого Git-репозиторію",
+      "показує локальну історію переміщень refs і допомагає відновити загублений commit",
+      "є commit, до якого можна дійти переходами через parent links"
+    ],
+    "explanation": "Є платформним запитом на review та інтеграцію змін однієї гілки в іншу.",
+    "interviewAnswer": "Pull Request: є платформним запитом на review та інтеграцію змін однієї гілки в іншу.",
+    "tags": [
+      "collaboration",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-120-code-review",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає code review у Git?",
+      "Яке твердження найточніше описує code review?",
+      "Оберіть правильне пояснення для code review."
+    ],
+    "correctAnswers": [
+      "перевіряє коректність, ризики, читабельність і тести до інтеграції",
+      "code review перевіряє коректність, ризики, читабельність і тести до інтеграції"
+    ],
+    "wrongAnswers": [
+      "вимагають негайної ротації credential, а потім за потреби очищення історії",
+      "показує стан tracked, untracked, staged і modified файлів",
+      "показує локальні гілки та позначає поточну",
+      "показує налаштовані remotes та їхні fetch і push URLs",
+      "тимчасово зберігає tracked-зміни та очищає working tree",
+      "знаходить найкращого спільного ancestor двох commits"
+    ],
+    "explanation": "Перевіряє коректність, ризики, читабельність і тести до інтеграції.",
+    "interviewAnswer": "code review: перевіряє коректність, ризики, читабельність і тести до інтеграції.",
+    "tags": [
+      "collaboration",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-121-feature-branch",
+    "category": "Git",
+    "difficulty": "Junior",
+    "questionVariants": [
+      "Що означає feature branch workflow у Git?",
+      "Яке твердження найточніше описує feature branch workflow?",
+      "Оберіть правильне пояснення для feature branch workflow."
+    ],
+    "correctAnswers": [
+      "ізолює задачу в окремій короткоживучій гілці",
+      "feature branch workflow ізолює задачу в окремій короткоживучій гілці"
+    ],
+    "wrongAnswers": [
+      "узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff",
+      "додає вибраний поточний вміст файлів до staging area",
+      "видаляє локальну гілку лише після перевірки, що вона merged",
+      "є звичайним початковим ім'ям remote після clone, але не спеціальним сервером Git",
+      "додає до stash також untracked-файли",
+      "є унікальним достатнім префіксом повного object ID у поточному репозиторії"
+    ],
+    "explanation": "Ізолює задачу в окремій короткоживучій гілці.",
+    "interviewAnswer": "feature branch workflow: ізолює задачу в окремій короткоживучій гілці.",
+    "tags": [
+      "workflow",
+      "junior"
+    ]
+  },
+  {
+    "id": "git-122-trunk-based",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає trunk-based development у Git?",
+      "Яке твердження найточніше описує trunk-based development?",
+      "Оберіть правильне пояснення для trunk-based development."
+    ],
+    "correctAnswers": [
+      "використовує часту інтеграцію малих змін у головну гілку та короткі branches",
+      "trunk-based development використовує часту інтеграцію малих змін у головну гілку та короткі branches"
+    ],
+    "wrongAnswers": [
+      "задає атрибути шляхів, зокрема text normalization, diff і merge drivers",
+      "дозволяє інтерактивно stage-ити окремі частини змін",
+      "примусово видаляє локальне посилання гілки без перевірки merge",
+      "часто вказує на оригінальний репозиторій, від якого створено fork",
+      "показує доступні stash entries",
+      "є платформним запитом на review та інтеграцію змін однієї гілки в іншу"
+    ],
+    "explanation": "Використовує часту інтеграцію малих змін у головну гілку та короткі branches.",
+    "interviewAnswer": "trunk-based development: використовує часту інтеграцію малих змін у головну гілку та короткі branches.",
+    "tags": [
+      "workflow",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-123-git-flow",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає Git Flow у Git?",
+      "Яке твердження найточніше описує Git Flow?",
+      "Оберіть правильне пояснення для Git Flow."
+    ],
+    "correctAnswers": [
+      "використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки",
+      "Git Flow використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки"
+    ],
+    "wrongAnswers": [
+      "включають system, global, local і worktree з відповідними пріоритетами",
+      "створює commit із поточного вмісту staging area",
+      "означає, що HEAD вказує прямо на commit, а не на branch reference",
+      "завантажує нові objects і remote-tracking refs без інтеграції в поточну гілку",
+      "застосовує stash, залишаючи його у списку",
+      "перевіряє коректність, ризики, читабельність і тести до інтеграції"
+    ],
+    "explanation": "Використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки.",
+    "interviewAnswer": "Git Flow: використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки.",
+    "tags": [
+      "workflow",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-124-squash-merge",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає squash merge на платформі у Git?",
+      "Яке твердження найточніше описує squash merge на платформі?",
+      "Оберіть правильне пояснення для squash merge на платформі."
+    ],
+    "correctAnswers": [
+      "створює один commit у цільовій гілці з усіх змін PR",
+      "squash merge на платформі створює один commit у цільовій гілці з усіх змін PR"
+    ],
+    "wrongAnswers": [
+      "створює скорочення для часто використовуваної Git-команди",
+      "коротко пояснює намір зміни та за потреби причину в тілі",
+      "може стати недосяжним після перемикання, якщо не створити гілку або tag",
+      "виконує fetch і потім інтегрує upstream через merge або rebase",
+      "застосовує stash і видаляє його після успішного застосування",
+      "ізолює задачу в окремій короткоживучій гілці"
+    ],
+    "explanation": "Створює один commit у цільовій гілці з усіх змін PR.",
+    "interviewAnswer": "squash merge на платформі: створює один commit у цільовій гілці з усіх змін PR.",
+    "tags": [
+      "workflow",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-125-rebase-merge",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає rebase merge на платформі у Git?",
+      "Яке твердження найточніше описує rebase merge на платформі?",
+      "Оберіть правильне пояснення для rebase merge на платформі."
+    ],
+    "correctAnswers": [
+      "додає commits PR лінійно поверх цільової гілки без merge commit",
+      "rebase merge на платформі додає commits PR лінійно поверх цільової гілки без merge commit"
+    ],
+    "wrongAnswers": [
+      "запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично",
+      "показує unstaged-різницю між working tree та index за замовчуванням",
+      "є основною гілкою, яку платформа використовує для clone, PR та налаштувань",
+      "надсилає локальні objects і оновлює дозволені refs віддаленого репозиторію",
+      "видаляє вибраний stash entry",
+      "використовує часту інтеграцію малих змін у головну гілку та короткі branches"
+    ],
+    "explanation": "Додає commits PR лінійно поверх цільової гілки без merge commit.",
+    "interviewAnswer": "rebase merge на платформі: додає commits PR лінійно поверх цільової гілки без merge commit.",
+    "tags": [
+      "workflow",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-126-protected-branch",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає protected branch у Git?",
+      "Яке твердження найточніше описує protected branch?",
+      "Оберіть правильне пояснення для protected branch."
+    ],
+    "correctAnswers": [
+      "обмежує прямий push, force push або merge без review і status checks",
+      "protected branch обмежує прямий push, force push або merge без review і status checks"
+    ],
+    "wrongAnswers": [
+      "перевіряє staged snapshot перед створенням commit",
+      "показує різницю між staging area та поточним HEAD",
+      "інтегрує історію вказаної гілки в поточну гілку",
+      "задає віддалену гілку за замовчуванням для pull і status-порівняння",
+      "створює гілку на початковому commit stash і застосовує зміни там",
+      "використовує довгоживучі develop і release-гілки, що підходить не кожному темпу доставки"
+    ],
+    "explanation": "Обмежує прямий push, force push або merge без review і status checks.",
+    "interviewAnswer": "protected branch: обмежує прямий push, force push або merge без review і status checks.",
+    "tags": [
+      "collaboration",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-127-required-checks",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає required status checks у Git?",
+      "Яке твердження найточніше описує required status checks?",
+      "Оберіть правильне пояснення для required status checks."
+    ],
+    "correctAnswers": [
+      "вимагають успішного CI до merge",
+      "required status checks вимагають успішного CI до merge"
+    ],
+    "wrongAnswers": [
+      "є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити",
+      "показує історію commits поточної гілки з доступними форматами й фільтрами",
+      "просто пересуває branch pointer вперед, коли історія не розійшлася",
+      "публікує гілку та налаштовує її upstream tracking reference",
+      "є стабільним іменованим посиланням на конкретний object, часто release commit",
+      "створює один commit у цільовій гілці з усіх змін PR"
+    ],
+    "explanation": "Вимагають успішного CI до merge.",
+    "interviewAnswer": "required status checks: вимагають успішного CI до merge.",
+    "tags": [
+      "collaboration",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-128-draft-pr",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає Draft Pull Request у Git?",
+      "Яке твердження найточніше описує Draft Pull Request?",
+      "Оберіть правильне пояснення для Draft Pull Request."
+    ],
+    "correctAnswers": [
+      "публікує роботу для раннього обговорення, але позначає її неготовою до merge",
+      "Draft Pull Request публікує роботу для раннього обговорення, але позначає її неготовою до merge"
+    ],
+    "wrongAnswers": [
+      "запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його",
+      "показує конкретний Git-об'єкт, зазвичай commit і його patch",
+      "має два або більше батьків і зберігає точку об'єднання історій",
+      "є локальним remote-tracking ref останнього відомого стану віддаленої main",
+      "є простим ref без окремого tag object і metadata",
+      "додає commits PR лінійно поверх цільової гілки без merge commit"
+    ],
+    "explanation": "Публікує роботу для раннього обговорення, але позначає її неготовою до merge.",
+    "interviewAnswer": "Draft Pull Request: публікує роботу для раннього обговорення, але позначає її неготовою до merge.",
+    "tags": [
+      "collaboration",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-129-review-small",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає невеликий Pull Request у Git?",
+      "Яке твердження найточніше описує невеликий Pull Request?",
+      "Оберіть правильне пояснення для невеликий Pull Request."
+    ],
+    "correctAnswers": [
+      "легше перевіряється, тестується та безпечніше інтегрується",
+      "невеликий Pull Request легше перевіряється, тестується та безпечніше інтегрується"
+    ],
+    "wrongAnswers": [
+      "дозволяє перевірити криптографічний підпис автора або системи підписання",
+      "показує останній commit і автора для кожного рядка файлу",
+      "примусово створює merge commit навіть за можливості fast-forward",
+      "видаляє застарілі remote-tracking refs, яких більше немає на remote",
+      "є окремим object із message, tagger, датою та можливим підписом",
+      "обмежує прямий push, force push або merge без review і status checks"
+    ],
+    "explanation": "Легше перевіряється, тестується та безпечніше інтегрується.",
+    "interviewAnswer": "невеликий Pull Request: легше перевіряється, тестується та безпечніше інтегрується.",
+    "tags": [
+      "collaboration",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-130-commit-secret",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає секрет у Git history у Git?",
+      "Яке твердження найточніше описує секрет у Git history?",
+      "Оберіть правильне пояснення для секрет у Git history."
+    ],
+    "correctAnswers": [
+      "залишається доступним у старих commits після звичайного видалення з останньої версії",
+      "секрет у Git history залишається доступним у старих commits після звичайного видалення з останньої версії"
+    ],
+    "wrongAnswers": [
+      "зберігає історію змін, авторство та дозволяє паралельну роботу над кодом",
+      "групує commits за авторами або іншими критеріями для огляду історії",
+      "виникає, коли Git не може автоматично узгодити конкуруючі зміни",
+      "видаляє branch reference на вказаному remote",
+      "надсилає локальні tags на remote, бо звичайний push не публікує всі tags автоматично",
+      "вимагають успішного CI до merge"
+    ],
+    "explanation": "Залишається доступним у старих commits після звичайного видалення з останньої версії.",
+    "interviewAnswer": "секрет у Git history: залишається доступним у старих commits після звичайного видалення з останньої версії.",
+    "tags": [
+      "security",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-131-secret-response",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає дії після commit секрету у Git?",
+      "Яке твердження найточніше описує дії після commit секрету?",
+      "Оберіть правильне пояснення для дії після commit секрету."
+    ],
+    "correctAnswers": [
+      "вимагають негайної ротації credential, а потім за потреби очищення історії",
+      "дії після commit секрету вимагають негайної ротації credential, а потім за потреби очищення історії"
+    ],
+    "wrongAnswers": [
+      "надає кожному clone повну локальну історію репозиторію",
+      "вже відомий Git і може бути unmodified, modified або staged",
+      "позначають у файлі варіанти HEAD, розділювач і зміни іншої сторони",
+      "перезаписує віддалений ref без перевірки нових чужих commits і є ризикованим",
+      "криптографічно підтверджує автора release-позначки",
+      "публікує роботу для раннього обговорення, але позначає її неготовою до merge"
+    ],
+    "explanation": "Вимагають негайної ротації credential, а потім за потреби очищення історії.",
+    "interviewAnswer": "дії після commit секрету: вимагають негайної ротації credential, а потім за потреби очищення історії.",
+    "tags": [
+      "security",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-132-line-endings",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає налаштування line endings у Git?",
+      "Яке твердження найточніше описує налаштування line endings?",
+      "Оберіть правильне пояснення для налаштування line endings."
+    ],
+    "correctAnswers": [
+      "узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff",
+      "налаштування line endings узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff"
+    ],
+    "wrongAnswers": [
+      "містить робочі файли та базу історії в каталозі .git",
+      "існує у working tree, але ще не доданий до історії Git",
+      "вимагає відредагувати правильний результат, stage-ити файл і завершити merge",
+      "перезаписує remote лише якщо його стан відповідає очікуваному локальному знанню",
+      "застосовує зміни вибраного commit поверх поточної гілки як новий commit",
+      "легше перевіряється, тестується та безпечніше інтегрується"
+    ],
+    "explanation": "Узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff.",
+    "interviewAnswer": "налаштування line endings: узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff.",
+    "tags": [
+      "configuration",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-133-gitattributes",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає файл .gitattributes у Git?",
+      "Яке твердження найточніше описує файл .gitattributes?",
+      "Оберіть правильне пояснення для файл .gitattributes."
+    ],
+    "correctAnswers": [
+      "задає атрибути шляхів, зокрема text normalization, diff і merge drivers",
+      "файл .gitattributes задає атрибути шляхів, зокрема text normalization, diff і merge drivers"
+    ],
+    "wrongAnswers": [
+      "створює новий Git-репозиторій у поточному каталозі",
+      "описує шаблони навмисно не відстежуваних файлів",
+      "намагається повернути стан до початку незавершеного merge",
+      "після fetch переносить локальні commits поверх оновленого upstream",
+      "розв'язується staging результату та виконанням cherry-pick --continue",
+      "залишається доступним у старих commits після звичайного видалення з останньої версії"
+    ],
+    "explanation": "Задає атрибути шляхів, зокрема text normalization, diff і merge drivers.",
+    "interviewAnswer": "файл .gitattributes: задає атрибути шляхів, зокрема text normalization, diff і merge drivers.",
+    "tags": [
+      "configuration",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-134-config-levels",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає рівні git config у Git?",
+      "Яке твердження найточніше описує рівні git config?",
+      "Оберіть правильне пояснення для рівні git config."
+    ],
+    "correctAnswers": [
+      "включають system, global, local і worktree з відповідними пріоритетами",
+      "рівні git config включають system, global, local і worktree з відповідними пріоритетами"
+    ],
+    "wrongAnswers": [
+      "створює локальну копію віддаленого репозиторію та налаштовує remote",
+      "не припиняє відстеження файлу, який уже є в index",
+      "означають відповідно поточну сторону та сторону, яку інтегрують",
+      "є серверною копією репозиторію у власному просторі користувача або організації",
+      "виконує бінарний пошук першого поганого commit між good і bad точками",
+      "вимагають негайної ротації credential, а потім за потреби очищення історії"
+    ],
+    "explanation": "Включають system, global, local і worktree з відповідними пріоритетами.",
+    "interviewAnswer": "рівні git config: включають system, global, local і worktree з відповідними пріоритетами.",
+    "tags": [
+      "configuration",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-135-alias",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає Git alias у Git?",
+      "Яке твердження найточніше описує Git alias?",
+      "Оберіть правильне пояснення для Git alias."
+    ],
+    "correctAnswers": [
+      "створює скорочення для часто використовуваної Git-команди",
+      "Git alias створює скорочення для часто використовуваної Git-команди"
+    ],
+    "wrongAnswers": [
+      "є поточним розгорнутим станом файлів, який користувач редагує",
+      "видаляє шлях з index, але зазвичай залишає файл у working tree",
+      "порівнює дві вершини з їхнім спільним ancestor для побудови результату",
+      "відновлює working tree файл із index або іншого вказаного джерела",
+      "автоматизує пошук регресії командою або тестовим скриптом",
+      "узгоджує LF і CRLF через attributes та core.autocrlf, зменшуючи шум diff"
+    ],
+    "explanation": "Створює скорочення для часто використовуваної Git-команди.",
+    "interviewAnswer": "Git alias: створює скорочення для часто використовуваної Git-команди.",
+    "tags": [
+      "configuration",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-136-hooks",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає Git hooks у Git?",
+      "Яке твердження найточніше описує Git hooks?",
+      "Оберіть правильне пояснення для Git hooks."
+    ],
+    "correctAnswers": [
+      "запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично",
+      "Git hooks запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично"
+    ],
+    "wrongAnswers": [
+      "зберігає підготовлений snapshot змін для наступного commit",
+      "видаляє tracked-файл із working tree та stage-ить видалення",
+      "переносить commits поточної гілки на нову основу, створюючи нові commits",
+      "прибирає зміни файлу зі staging area, зазвичай не змінюючи working tree",
+      "дозволяє мати кілька working trees одного репозиторію для різних гілок",
+      "задає атрибути шляхів, зокрема text normalization, diff і merge drivers"
+    ],
+    "explanation": "Запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично.",
+    "interviewAnswer": "Git hooks: запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично.",
+    "tags": [
+      "automation",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-137-pre-commit",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає pre-commit hook у Git?",
+      "Яке твердження найточніше описує pre-commit hook?",
+      "Оберіть правильне пояснення для pre-commit hook."
+    ],
+    "correctAnswers": [
+      "перевіряє staged snapshot перед створенням commit",
+      "pre-commit hook перевіряє staged snapshot перед створенням commit"
+    ],
+    "wrongAnswers": [
+      "є незмінним snapshot із повідомленням, авторством і посиланням на батьків",
+      "переміщує файл і stage-ить відповідні зміни, хоча Git визначає rename за схожістю",
+      "переписує commit IDs, бо створює нові commit objects",
+      "створює новий commit, що скасовує зміни вибраного commit",
+      "зберігає посилання на конкретний commit іншого репозиторію",
+      "включають system, global, local і worktree з відповідними пріоритетами"
+    ],
+    "explanation": "Перевіряє staged snapshot перед створенням commit.",
+    "interviewAnswer": "pre-commit hook: перевіряє staged snapshot перед створенням commit.",
+    "tags": [
+      "automation",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-138-ci-vs-hook",
+    "category": "Git",
+    "difficulty": "Middle",
+    "questionVariants": [
+      "Що означає CI порівняно з локальним hook у Git?",
+      "Яке твердження найточніше описує CI порівняно з локальним hook?",
+      "Оберіть правильне пояснення для CI порівняно з локальним hook."
+    ],
+    "correctAnswers": [
+      "є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити",
+      "CI порівняно з локальним hook є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити"
+    ],
+    "wrongAnswers": [
+      "показує стан tracked, untracked, staged і modified файлів",
+      "є символічним посиланням на поточну гілку або конкретний commit",
+      "може спричинити дублювання та конфлікти для інших розробників",
+      "є безпечнішим за переписування, бо зберігає наявні commits",
+      "ініціалізує та checkout-ить записані commits вкладених submodules",
+      "створює скорочення для часто використовуваної Git-команди"
+    ],
+    "explanation": "Є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити.",
+    "interviewAnswer": "CI порівняно з локальним hook: є централізованою обов'язковою перевіркою, тоді як локальний hook можна обійти або не встановити.",
+    "tags": [
+      "automation",
+      "middle"
+    ]
+  },
+  {
+    "id": "git-139-rerere",
+    "category": "Git",
+    "difficulty": "Senior",
+    "questionVariants": [
+      "Що означає git rerere у Git?",
+      "Яке твердження найточніше описує git rerere?",
+      "Оберіть правильне пояснення для git rerere."
+    ],
+    "correctAnswers": [
+      "запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його",
+      "git rerere запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його"
+    ],
+    "wrongAnswers": [
+      "додає вибраний поточний вміст файлів до staging area",
+      "є рухомим посиланням на останній commit лінії розробки",
+      "продовжує rebase після розв'язання та staging конфліктів",
+      "пересуває поточну гілку та залежно від режиму змінює index і working tree",
+      "вбудовує історію іншого проєкту в підкаталог без окремого .git усередині",
+      "запускають локальні скрипти на подіях commit, push або receive, але не поширюються clone автоматично"
+    ],
+    "explanation": "Запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його.",
+    "interviewAnswer": "git rerere: запам'ятовує спосіб розв'язання конфлікту й може повторно застосувати його.",
+    "tags": [
+      "conflicts",
+      "senior"
+    ]
+  },
+  {
+    "id": "git-140-signed-commit",
+    "category": "Git",
+    "difficulty": "Senior",
+    "questionVariants": [
+      "Що означає підписаний commit у Git?",
+      "Яке твердження найточніше описує підписаний commit?",
+      "Оберіть правильне пояснення для підписаний commit."
+    ],
+    "correctAnswers": [
+      "дозволяє перевірити криптографічний підпис автора або системи підписання",
+      "підписаний commit дозволяє перевірити криптографічний підпис автора або системи підписання"
+    ],
+    "wrongAnswers": [
+      "дозволяє інтерактивно stage-ити окремі частини змін",
+      "створює нову гілку на поточному commit без перемикання",
+      "скасовує поточний rebase і повертає початковий стан гілки",
+      "пересуває HEAD, залишаючи index і working tree без змін",
+      "переписує велику частину історії для видалення секретів або зміни структури",
+      "перевіряє staged snapshot перед створенням commit"
+    ],
+    "explanation": "Дозволяє перевірити криптографічний підпис автора або системи підписання.",
+    "interviewAnswer": "підписаний commit: дозволяє перевірити криптографічний підпис автора або системи підписання.",
+    "tags": [
+      "security",
+      "senior"
+    ]
+  }
+]

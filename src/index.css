@@ -1,0 +1,45 @@
+﻿:root {
+  font-family:
+    Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #f4f7f5;
+  background: #0c0f0e;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: #0c0f0e;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #0c0f0e;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button,
+select,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  color: #07110d;
+  background: #77e5b5;
+}
